@@ -311,7 +311,15 @@
                                       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                                       <xs:element name="AirInfiltrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                                      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                                      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                                       <xs:element ref="auc:Location" minOccurs="0"/>
+                                      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                                       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
                                       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
                                       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -387,7 +395,15 @@
                                       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                                       <xs:element name="WaterInfiltrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                                      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                                      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                                      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                                       <xs:element ref="auc:Location" minOccurs="0"/>
+                                      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                                       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
                                       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
                                       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -5621,6 +5637,7 @@
                           </xs:annotation>
                         </xs:element>
                         <xs:element ref="auc:Location" minOccurs="0"/>
+                        <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                         <xs:element ref="auc:YearInstalled" minOccurs="0"/>
                         <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
                         <xs:element ref="auc:Manufacturer" minOccurs="0"/>
@@ -5628,6 +5645,13 @@
                         <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                        <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                        <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
                       </xs:sequence>
@@ -5766,6 +5790,7 @@
                           </xs:annotation>
                         </xs:element>
                         <xs:element ref="auc:Location" minOccurs="0"/>
+                        <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                         <xs:element ref="auc:YearInstalled" minOccurs="0"/>
                         <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
                         <xs:element ref="auc:Manufacturer" minOccurs="0"/>
@@ -5773,6 +5798,13 @@
                         <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                        <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                        <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                       </xs:sequence>
                       <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -5958,8 +5990,16 @@
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element name="DeliveryCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                        <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                        <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:Location" minOccurs="0"/>
+                        <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                         <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                       </xs:sequence>
                       <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -5991,6 +6031,7 @@
         </xs:complexType>
       </xs:element>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Priority" minOccurs="0"/>
       <xs:element name="FrequencyOfMaintenance" minOccurs="0">
         <xs:annotation>
@@ -6069,6 +6110,13 @@
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element name="HVACSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -6283,6 +6331,7 @@
           <xs:documentation>Physical location of system.</xs:documentation>
         </xs:annotation>
       </xs:element>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:YearInstalled" minOccurs="0">
         <xs:annotation>
           <xs:documentation>Year the system was originally installed in the building. (CCYY)</xs:documentation>
@@ -6324,6 +6373,13 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="DuctSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
     </xs:sequence>
@@ -6530,6 +6586,7 @@
       </xs:choice>
       <xs:element name="HeatingPlantCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:YearInstalled" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:BuildingAutomationSystem" minOccurs="0">
@@ -6544,6 +6601,13 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -6708,6 +6772,7 @@
       </xs:element>
       <xs:element name="CoolingPlantCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:YearInstalled" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:BuildingAutomationSystem" minOccurs="0">
@@ -6722,6 +6787,13 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -6993,6 +7065,7 @@
       </xs:choice>
       <xs:element name="CondenserPlantCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:YearInstalled" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:BuildingAutomationSystem" minOccurs="0">
@@ -7007,6 +7080,13 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -7232,6 +7312,7 @@
         </xs:complexType>
       </xs:element>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element name="OtherHVACSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:Controls" minOccurs="0">
@@ -7279,6 +7360,13 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -7775,6 +7863,7 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0">
         <xs:annotation>
           <xs:documentation>Establishes whether the system applies to one or more entire buildings, section, spaces, or zones within buildings. Power consuming system loads should be distributed in proportion to the floor areas of LinkedPremises. Envelope systems should be distributed in proportion to the exterior surface areas of linked premises.</xs:documentation>
@@ -7784,6 +7873,13 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="LightingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8298,6 +8394,7 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element name="DomesticHotWaterSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0">
         <xs:annotation>
@@ -8308,6 +8405,13 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
     <xs:attribute ref="auc:Status"/>
@@ -8410,6 +8514,7 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0">
         <xs:annotation>
           <xs:documentation>Establishes whether the system applies to one or more entire buildings, sections, spaces, or zones within buildings. Power consuming system loads should be distributed in proportion to the floor areas of linked premises. Envelope systems should be distributed in proportion to the exterior surface areas of linked premises.</xs:documentation>
@@ -8419,6 +8524,13 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="CookingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8673,9 +8785,17 @@
                         <xs:element ref="auc:Manufacturer" minOccurs="0"/>
                         <xs:element ref="auc:ModelNumber" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+                        <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+                        <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+                        <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
                         <xs:element name="AntiSweatHeaterCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:Location" minOccurs="0"/>
+                        <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                         <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
@@ -8710,11 +8830,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="RefrigerationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8817,11 +8945,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="DishwasherSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8923,11 +9059,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="LaundrySystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9077,9 +9221,17 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedSystemIDs" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="PumpSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
     </xs:sequence>
@@ -9292,11 +9444,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedSystemIDs" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="FanSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9431,11 +9591,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedSystemIDs" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="MotorSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9514,8 +9682,16 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="HeatRecoverySystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -9740,8 +9916,16 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="WallSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -9912,8 +10096,16 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="CeilingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -10170,8 +10362,16 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="RoofSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -10666,9 +10866,17 @@
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="FenestrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
     </xs:sequence>
@@ -10788,8 +10996,16 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="ExteriorFloorSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -11034,8 +11250,16 @@
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element name="FoundationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -11112,11 +11336,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="CriticalITSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11196,11 +11428,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="PlugElectricLoadCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11273,11 +11513,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="ProcessGasElectricLoadCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11357,10 +11605,18 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
     <xs:attribute ref="auc:Status"/>
@@ -11654,11 +11910,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="OnsiteStorageTransmissionGenerationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
     </xs:sequence>
@@ -11775,10 +12039,18 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="PoolCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
@@ -11877,11 +12149,19 @@
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
       <xs:element name="WaterSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
     </xs:sequence>
@@ -13090,6 +13370,134 @@
           </xs:complexType>
         </xs:element>
       </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentIdentifiers">
+    <xs:annotation>
+      <xs:documentation>Other identifiers for the asset, such as its name in the building control system, an asset tag, or a maintenance system ID. Equipment ID keeps the tag used on the drawings.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="EquipmentIdentifier" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>One identifier for the asset.</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="auc:EquipmentIdentifierLabel"/>
+              <xs:element ref="auc:IdentifierCustomName" minOccurs="0"/>
+              <xs:element ref="auc:IdentifierValue"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentIdentifierLabel">
+    <xs:annotation>
+      <xs:documentation>Kind of identifier.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="Control system name"/>
+        <xs:enumeration value="Asset tag"/>
+        <xs:enumeration value="Maintenance system ID"/>
+        <xs:enumeration value="Serial number"/>
+        <xs:enumeration value="Custom"/>
+        <xs:enumeration value="Other"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="DocumentReferences">
+    <xs:annotation>
+      <xs:documentation>Places in linked files, such as construction drawings, where data for the asset appears.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="DocumentReference" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>A place in a linked file where data for the asset appears. IDref points to a File.</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="SheetNumber" type="xs:string" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Sheet number within the file, for example "M-601".</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="TableTitle" type="xs:string" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Title of the table on the sheet where the data appears, for example "Rooftop Unit Schedule".</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+              <xs:element name="RowLabel" type="xs:string" minOccurs="0">
+                <xs:annotation>
+                  <xs:documentation>Label of the row in the table that describes the asset, usually its tag.</xs:documentation>
+                </xs:annotation>
+              </xs:element>
+            </xs:sequence>
+            <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentNotes" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Notes about the asset, such as remarks from an equipment schedule.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="LocationDescription" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Location of the asset in words, such as a room name or number, where Location alone is not specific enough.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="OperatingWeight">
+    <xs:annotation>
+      <xs:documentation>Operating weight of the asset. (lb)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentLength">
+    <xs:annotation>
+      <xs:documentation>Overall length of the asset. (in.)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentWidth">
+    <xs:annotation>
+      <xs:documentation>Overall width of the asset. (in.)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="EquipmentHeight">
+    <xs:annotation>
+      <xs:documentation>Overall height of the asset. (in.)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
     </xs:complexType>
   </xs:element>
   <xs:element name="OccupancyClassification" type="auc:OccupancyClassificationType">
