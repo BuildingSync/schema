@@ -119,7 +119,6 @@ None. Adding enumeration values and optional elements is non-breaking (minor): a
 
 ## References
 
-- GitHub issue: #TBD (open the issue first and link it here)
 - [U.S. Department of Energy, 2023 central air conditioner and heat pump standards FAQ](https://www1.eere.energy.gov/buildings/appliance_standards/pdfs/2023_CAC_Standards_FAQ_10-5-2022_Final.pdf)
 - AHRI Standard 550/590 (I-P), for IPLV and NPLV
 - [Michigan State University, Bessey Hall chiller replacement drawings, project CP23031](https://ipf.msu.edu/sites/default/files/2023-10/CP23031_Drawings.pdf)
