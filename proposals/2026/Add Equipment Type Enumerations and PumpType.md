@@ -106,6 +106,5 @@ None. Adding enumeration values and optional elements is non-breaking (minor): a
 
 ## References
 
-- GitHub issue: #TBD (open the issue first and link it here)
 - [Michigan State University, Bessey Hall chiller replacement drawings, project CP23031](https://ipf.msu.edu/sites/default/files/2023-10/CP23031_Drawings.pdf)
 - [Massillon City Schools, East Elementary HVAC schedules, sheet M-501](https://mcgis.massillonohio.gov/archives/SitePlan/2023/Massillon%20City%20Schools/East%20side%20school/East%20Elem%20Drawings-%20July%20submission%20FINAL/Volume%202%20of%202/7%20-%20Mechanical/M-501%20-%20HVAC%20SCHEDULES.pdf)
