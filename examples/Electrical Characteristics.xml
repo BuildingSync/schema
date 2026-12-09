@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<auc:BuildingSync xmlns:auc="http://buildingsync.net/schemas/bedes-auc/2019" version="2.7.0">
+  <auc:Facilities>
+    <auc:Facility ID="Facility-1">
+      <auc:Sites>
+        <auc:Site ID="Site-1">
+          <auc:Buildings>
+            <auc:Building ID="Building-1">
+              <auc:PremisesName>Example store, electrical ratings</auc:PremisesName>
+            </auc:Building>
+          </auc:Buildings>
+        </auc:Site>
+      </auc:Sites>
+      <auc:Systems>
+        <auc:HVACSystems>
+          <auc:HVACSystem ID="HVACSystem-RTU-1">
+            <auc:EquipmentID>RTU-1</auc:EquipmentID>
+            <auc:ElectricalCharacteristics>
+              <auc:RatedVoltage auc:Source="Drawings">460</auc:RatedVoltage>
+              <auc:PhaseCount>3</auc:PhaseCount>
+              <auc:RatedFrequency>60</auc:RatedFrequency>
+              <auc:MinimumCircuitAmpacity auc:Source="Drawings">38</auc:MinimumCircuitAmpacity>
+              <auc:MaximumOvercurrentProtection auc:Source="Drawings">50</auc:MaximumOvercurrentProtection>
+              <auc:RatedCurrents>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>3.1</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+              </auc:RatedCurrents>
+              <auc:MotorControl>Variable-frequency drive</auc:MotorControl>
+              <auc:DisconnectType>Unit-mounted</auc:DisconnectType>
+              <auc:BackupPowerConnected>false</auc:BackupPowerConnected>
+              <auc:PanelCircuitReference>RP-1 1,3,5</auc:PanelCircuitReference>
+            </auc:ElectricalCharacteristics>
+          </auc:HVACSystem>
+        </auc:HVACSystems>
+        <auc:RefrigerationSystems>
+          <auc:RefrigerationSystem ID="RefrigerationSystem-CU-F01">
+            <auc:RefrigerationSystemCategory>
+              <auc:CentralRefrigerationSystem>
+                <auc:Refrigerant>R404a</auc:Refrigerant>
+              </auc:CentralRefrigerationSystem>
+            </auc:RefrigerationSystemCategory>
+            <auc:EquipmentID>CU-F01</auc:EquipmentID>
+            <auc:ElectricalCharacteristics>
+              <auc:RatedVoltage auc:Source="Drawings">208</auc:RatedVoltage>
+              <auc:PhaseCount>3</auc:PhaseCount>
+              <auc:RatedFrequency>60</auc:RatedFrequency>
+              <auc:MaximumOvercurrentProtection auc:Source="Drawings">30</auc:MaximumOvercurrentProtection>
+              <auc:RatedCurrents>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>12.8</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Locked-rotor</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>74</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Fan motor</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>1.1</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+              </auc:RatedCurrents>
+              <auc:DisconnectType>Unit-mounted</auc:DisconnectType>
+            </auc:ElectricalCharacteristics>
+          </auc:RefrigerationSystem>
+          <auc:RefrigerationSystem ID="RefrigerationSystem-C01">
+            <auc:RefrigerationSystemCategory>
+              <auc:RefrigerationUnit>
+                <auc:RefrigerationUnitType>Refrigerator</auc:RefrigerationUnitType>
+                <auc:DefrostingType>Off cycle</auc:DefrostingType>
+              </auc:RefrigerationUnit>
+            </auc:RefrigerationSystemCategory>
+            <auc:EquipmentID>C01</auc:EquipmentID>
+            <auc:ElectricalCharacteristics>
+              <auc:RatedVoltage auc:Source="Drawings">115</auc:RatedVoltage>
+              <auc:PhaseCount>1</auc:PhaseCount>
+              <auc:RatedFrequency>60</auc:RatedFrequency>
+              <auc:RatedCurrents>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Fan motor</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>2.2</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Lighting</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>1.6</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Anti-sweat heater</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>2.9</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+              </auc:RatedCurrents>
+            </auc:ElectricalCharacteristics>
+          </auc:RefrigerationSystem>
+        </auc:RefrigerationSystems>
+        <auc:PumpSystems>
+          <auc:PumpSystem ID="PumpSystem-P-1">
+            <auc:PumpControlType>VFD</auc:PumpControlType>
+            <auc:EquipmentID>P-1</auc:EquipmentID>
+            <auc:ElectricalCharacteristics>
+              <auc:RatedVoltage auc:Source="Drawings">460</auc:RatedVoltage>
+              <auc:PhaseCount>3</auc:PhaseCount>
+              <auc:RatedFrequency>60</auc:RatedFrequency>
+              <auc:RatedInputPower>5.6</auc:RatedInputPower>
+              <auc:RatedInputPowerUnits>kW</auc:RatedInputPowerUnits>
+              <auc:MotorControl>Variable-frequency drive</auc:MotorControl>
+              <auc:DisconnectType>Fused</auc:DisconnectType>
+              <auc:BackupPowerConnected>true</auc:BackupPowerConnected>
+              <auc:PanelCircuitReference>EP-1 7,9,11</auc:PanelCircuitReference>
+            </auc:ElectricalCharacteristics>
+          </auc:PumpSystem>
+        </auc:PumpSystems>
+        <auc:FanSystems>
+          <auc:FanSystem ID="FanSystem-EF-1">
+            <auc:FanApplication>Exhaust</auc:FanApplication>
+            <auc:EquipmentID>EF-1</auc:EquipmentID>
+            <auc:ElectricalCharacteristics>
+              <auc:RatedVoltage auc:Source="Drawings">115</auc:RatedVoltage>
+              <auc:PhaseCount>1</auc:PhaseCount>
+              <auc:RatedFrequency>60</auc:RatedFrequency>
+              <auc:RatedCurrents>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>4.2</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+              </auc:RatedCurrents>
+              <auc:MotorControl>Electronically commutated motor</auc:MotorControl>
+              <auc:PanelCircuitReference>LP-2 14</auc:PanelCircuitReference>
+            </auc:ElectricalCharacteristics>
+          </auc:FanSystem>
+        </auc:FanSystems>
+      </auc:Systems>
+    </auc:Facility>
+  </auc:Facilities>
+</auc:BuildingSync>
