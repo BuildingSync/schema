@@ -5747,6 +5747,7 @@
                         </xs:element>
                         <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
                         <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+                        <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
                         <xs:element ref="auc:Capacity" minOccurs="0"/>
                         <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
                         <xs:element ref="auc:NumberOfDiscreteCoolingStages" minOccurs="0"/>
@@ -6639,6 +6640,7 @@
               </xs:element>
               <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
               <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+              <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
               <xs:element ref="auc:Capacity" minOccurs="0">
                 <xs:annotation>
                   <xs:documentation>Capacity of the system.</xs:documentation>
@@ -6681,6 +6683,7 @@
             <xs:sequence>
               <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
               <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+              <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
               <xs:element ref="auc:Capacity" minOccurs="0"/>
               <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
               <xs:element ref="auc:RatedCoolingSensibleHeatRatio" minOccurs="0"/>
@@ -13878,6 +13881,7 @@
         <xs:enumeration value="AFUE"/>
         <xs:enumeration value="HSPF"/>
         <xs:enumeration value="Thermal Efficiency"/>
+        <xs:enumeration value="HSPF2"/>
         <xs:enumeration value="Other"/>
         <xs:enumeration value="Unknown"/>
       </xs:restriction>
@@ -14028,9 +14032,42 @@
         <xs:enumeration value="EER"/>
         <xs:enumeration value="SEER"/>
         <xs:enumeration value="kW/ton"/>
+        <xs:enumeration value="IEER"/>
+        <xs:enumeration value="SEER2"/>
+        <xs:enumeration value="EER2"/>
+        <xs:enumeration value="IPLV">
+          <xs:annotation>
+            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590: kW/ton for water-cooled chillers and EER for air-cooled chillers.</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="NPLV">
+          <xs:annotation>
+            <xs:documentation>Non-standard part-load value of a chiller, as defined in AHRI Standard 550/590: the integrated part-load value at the project's design conditions instead of standard rating conditions, in the same units as IPLV.</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
         <xs:enumeration value="Other"/>
       </xs:restriction>
     </xs:simpleType>
+  </xs:element>
+  <xs:element name="AdditionalCoolingEfficiencyRatings">
+    <xs:annotation>
+      <xs:documentation>Further cooling efficiency ratings of the same equipment, such as part-load ratings (IEER, IPLV or NPLV) listed alongside a full-load rating. Record the primary rating in Annual Cooling Efficiency Value and Annual Cooling Efficiency Units.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="AdditionalCoolingEfficiencyRating" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>One further cooling efficiency rating, as a value and the measure it is expressed in.</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="auc:AnnualCoolingEfficiencyValue"/>
+              <xs:element ref="auc:AnnualCoolingEfficiencyUnits"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
   </xs:element>
   <xs:element name="WaterCooledCondenserFlowControl">
     <xs:annotation>
