@@ -123,7 +123,6 @@ None. Adding enumeration values and optional elements is non-breaking (minor): a
 
 ## References
 
-- GitHub issue: #TBD (open the issue first and link it here)
 - [U.S. EPA, Technology Transitions reconsideration proposal fact sheet, September 2025](https://www.epa.gov/system/files/documents/2025-09/sept-2025-technology-transitions-reconsideration-proposal-fact-sheet.pdf)
 - [Hussmann, Mini Outdoor Systems and Krack catalog](https://www.hussmann.com/ns/Documents/Mini_Outdoor_Systems_and_Krack_Catalog.pdf)
 - [Hussmann, ID5NL display case data sheet](https://www.hussmann.com/ns/Data_Sheets/DS_ID5NL_0541490_EN.pdf)
