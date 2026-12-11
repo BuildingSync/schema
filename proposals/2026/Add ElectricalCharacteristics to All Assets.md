@@ -6,7 +6,7 @@ This proposal adds an optional `auc:ElectricalCharacteristics` element to all 35
 
 - rated voltage, phase count and frequency, often printed together as "460/3/60";
 - minimum circuit ampacity (MCA) and maximum overcurrent protection (MOCP or MOPD);
-- rated currents, such as compressor rated-load and locked-rotor amps, and fan, heater, defrost, lighting and anti-sweat heater amps;
+- rated currents, such as compressor rated-load and locked-rotor amps, and fan, heater, defrost, lighting and anti-sweat heater amps, with current basis separate from the optional component label;
 - rated input power (connected load);
 - how motors are started or their speed controlled, and the type of disconnect;
 - whether the asset is on backup power, and the panel and circuit that feed it.
@@ -135,6 +135,7 @@ Add the following global elements. The numeric elements carry the existing `auc:
         </xs:annotation>
         <xs:complexType>
           <xs:sequence>
+            <xs:element ref="auc:RatedCurrentComponent" minOccurs="0"/>
             <xs:element ref="auc:RatedCurrentType" minOccurs="0"/>
             <xs:element ref="auc:RatedCurrentValue"/>
           </xs:sequence>
@@ -143,20 +144,20 @@ Add the following global elements. The numeric elements carry the existing `auc:
     </xs:sequence>
   </xs:complexType>
 </xs:element>
+<xs:element name="RatedCurrentComponent" type="xs:string">
+  <xs:annotation>
+    <xs:documentation>Component to which the rated current applies, identified by a component name or label, such as Compressor 1 or Fan motor.</xs:documentation>
+  </xs:annotation>
+</xs:element>
 <xs:element name="RatedCurrentType">
   <xs:annotation>
-    <xs:documentation>Basis or component of a rated current.</xs:documentation>
+    <xs:documentation>Basis of a rated current.</xs:documentation>
   </xs:annotation>
   <xs:simpleType>
     <xs:restriction base="xs:string">
       <xs:enumeration value="Full-load"/>
       <xs:enumeration value="Rated-load"/>
       <xs:enumeration value="Locked-rotor"/>
-      <xs:enumeration value="Fan motor"/>
-      <xs:enumeration value="Heater"/>
-      <xs:enumeration value="Defrost heater"/>
-      <xs:enumeration value="Anti-sweat heater"/>
-      <xs:enumeration value="Lighting"/>
       <xs:enumeration value="Nameplate"/>
       <xs:enumeration value="Other"/>
       <xs:enumeration value="Unknown"/>
@@ -302,14 +303,22 @@ The pull request adds an example file with the new elements, including the fragm
     <auc:MaximumOvercurrentProtection auc:Source="Drawings">50</auc:MaximumOvercurrentProtection>
     <auc:RatedCurrents>
       <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
         <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
         <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
       </auc:RatedCurrent>
       <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Compressor 2</auc:RatedCurrentComponent>
         <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
         <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
       </auc:RatedCurrent>
       <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
+        <auc:RatedCurrentType>Locked-rotor</auc:RatedCurrentType>
+        <auc:RatedCurrentValue>74</auc:RatedCurrentValue>
+      </auc:RatedCurrent>
+      <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
         <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
         <auc:RatedCurrentValue>3.1</auc:RatedCurrentValue>
       </auc:RatedCurrent>
@@ -337,15 +346,18 @@ The pull request adds an example file with the new elements, including the fragm
     <auc:MaximumOvercurrentProtection auc:Source="Drawings">30</auc:MaximumOvercurrentProtection>
     <auc:RatedCurrents>
       <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
         <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
         <auc:RatedCurrentValue>12.8</auc:RatedCurrentValue>
       </auc:RatedCurrent>
       <auc:RatedCurrent>
+        <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
         <auc:RatedCurrentType>Locked-rotor</auc:RatedCurrentType>
         <auc:RatedCurrentValue>74</auc:RatedCurrentValue>
       </auc:RatedCurrent>
       <auc:RatedCurrent>
-        <auc:RatedCurrentType>Fan motor</auc:RatedCurrentType>
+        <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
+        <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
         <auc:RatedCurrentValue>1.1</auc:RatedCurrentValue>
       </auc:RatedCurrent>
     </auc:RatedCurrents>

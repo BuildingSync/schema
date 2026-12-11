@@ -23,14 +23,22 @@
               <auc:MaximumOvercurrentProtection auc:Source="Drawings">50</auc:MaximumOvercurrentProtection>
               <auc:RatedCurrents>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Compressor 2</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>14.7</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
+                  <auc:RatedCurrentType>Locked-rotor</auc:RatedCurrentType>
+                  <auc:RatedCurrentValue>74</auc:RatedCurrentValue>
+                </auc:RatedCurrent>
+                <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>3.1</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
@@ -57,15 +65,18 @@
               <auc:MaximumOvercurrentProtection auc:Source="Drawings">30</auc:MaximumOvercurrentProtection>
               <auc:RatedCurrents>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Rated-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>12.8</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Compressor 1</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Locked-rotor</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>74</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
-                  <auc:RatedCurrentType>Fan motor</auc:RatedCurrentType>
+                  <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
+                  <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>1.1</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
               </auc:RatedCurrents>
@@ -86,15 +97,18 @@
               <auc:RatedFrequency>60</auc:RatedFrequency>
               <auc:RatedCurrents>
                 <auc:RatedCurrent>
-                  <auc:RatedCurrentType>Fan motor</auc:RatedCurrentType>
+                  <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
+                  <auc:RatedCurrentType>Nameplate</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>2.2</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
-                  <auc:RatedCurrentType>Lighting</auc:RatedCurrentType>
+                  <auc:RatedCurrentComponent>Lighting</auc:RatedCurrentComponent>
+                  <auc:RatedCurrentType>Nameplate</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>1.6</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
                 <auc:RatedCurrent>
-                  <auc:RatedCurrentType>Anti-sweat heater</auc:RatedCurrentType>
+                  <auc:RatedCurrentComponent>Anti-sweat heater</auc:RatedCurrentComponent>
+                  <auc:RatedCurrentType>Nameplate</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>2.9</auc:RatedCurrentValue>
                 </auc:RatedCurrent>
               </auc:RatedCurrents>
@@ -128,6 +142,7 @@
               <auc:RatedFrequency>60</auc:RatedFrequency>
               <auc:RatedCurrents>
                 <auc:RatedCurrent>
+                  <auc:RatedCurrentComponent>Fan motor</auc:RatedCurrentComponent>
                   <auc:RatedCurrentType>Full-load</auc:RatedCurrentType>
                   <auc:RatedCurrentValue>4.2</auc:RatedCurrentValue>
                 </auc:RatedCurrent>

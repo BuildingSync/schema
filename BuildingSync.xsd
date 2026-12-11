@@ -17596,6 +17596,7 @@
           </xs:annotation>
           <xs:complexType>
             <xs:sequence>
+              <xs:element ref="auc:RatedCurrentComponent" minOccurs="0"/>
               <xs:element ref="auc:RatedCurrentType" minOccurs="0"/>
               <xs:element ref="auc:RatedCurrentValue"/>
             </xs:sequence>
@@ -17604,20 +17605,20 @@
       </xs:sequence>
     </xs:complexType>
   </xs:element>
+  <xs:element name="RatedCurrentComponent" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Component to which the rated current applies, identified by a component name or label, such as Compressor 1 or Fan motor.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
   <xs:element name="RatedCurrentType">
     <xs:annotation>
-      <xs:documentation>Basis or component of a rated current.</xs:documentation>
+      <xs:documentation>Basis of a rated current.</xs:documentation>
     </xs:annotation>
     <xs:simpleType>
       <xs:restriction base="xs:string">
         <xs:enumeration value="Full-load"/>
         <xs:enumeration value="Rated-load"/>
         <xs:enumeration value="Locked-rotor"/>
-        <xs:enumeration value="Fan motor"/>
-        <xs:enumeration value="Heater"/>
-        <xs:enumeration value="Defrost heater"/>
-        <xs:enumeration value="Anti-sweat heater"/>
-        <xs:enumeration value="Lighting"/>
         <xs:enumeration value="Nameplate"/>
         <xs:enumeration value="Other"/>
         <xs:enumeration value="Unknown"/>
