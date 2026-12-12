@@ -5809,6 +5809,7 @@
                                               <xs:restriction base="xs:string">
                                                 <xs:enumeration value="Perimeter baseboard"/>
                                                 <xs:enumeration value="Chilled beam"/>
+                                                <xs:enumeration value="Fin-tube radiation"/>
                                                 <xs:enumeration value="Other"/>
                                                 <xs:enumeration value="Unknown"/>
                                               </xs:restriction>
@@ -7556,6 +7557,8 @@
             <xs:enumeration value="Recessed"/>
             <xs:enumeration value="Surface"/>
             <xs:enumeration value="Suspended"/>
+            <xs:enumeration value="Track"/>
+            <xs:enumeration value="Wall-mounted"/>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -9059,6 +9062,30 @@
             <xs:enumeration value="Potable Cold Water"/>
             <xs:enumeration value="Refrigerant"/>
             <xs:enumeration value="Air"/>
+            <xs:enumeration value="Heating Hot Water"/>
+            <xs:enumeration value="Heat Recovery"/>
+            <xs:enumeration value="Radiant"/>
+            <xs:enumeration value="Other"/>
+            <xs:enumeration value="Unknown"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="PumpType" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Physical type of pump.</xs:documentation>
+        </xs:annotation>
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="In-line"/>
+            <xs:enumeration value="Circulator"/>
+            <xs:enumeration value="End suction"/>
+            <xs:enumeration value="Split case"/>
+            <xs:enumeration value="Vertical turbine"/>
+            <xs:enumeration value="Base-mounted">
+              <xs:annotation>
+                <xs:documentation>Pump and motor mounted together on a base, such as a frame-mounted end-suction or split-case pump, where the schedule gives only the mounting.</xs:documentation>
+              </xs:annotation>
+            </xs:enumeration>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -9204,6 +9231,8 @@
             <xs:enumeration value="Supply"/>
             <xs:enumeration value="Return"/>
             <xs:enumeration value="Exhaust"/>
+            <xs:enumeration value="Transfer"/>
+            <xs:enumeration value="Relief"/>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -14411,6 +14440,8 @@
                   <xs:enumeration value="Fan coil 2 pipe"/>
                   <xs:enumeration value="Fan coil 4 pipe"/>
                   <xs:enumeration value="VRF terminal units"/>
+                  <xs:enumeration value="Unit heater"/>
+                  <xs:enumeration value="Cabinet unit heater"/>
                   <xs:enumeration value="Other"/>
                   <xs:enumeration value="Unknown"/>
                 </xs:restriction>
@@ -15053,6 +15084,7 @@
       <xs:enumeration value="PROFIBUS FMS"/>
       <xs:enumeration value="X10"/>
       <xs:enumeration value="ZigBee"/>
+      <xs:enumeration value="LoRaWAN"/>
       <xs:enumeration value="Other"/>
       <xs:enumeration value="Unknown"/>
       <xs:enumeration value="None"/>
