@@ -5700,6 +5700,7 @@
                                     <xs:element ref="auc:CompressorStaging" minOccurs="0"/>
                                     <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
                                     <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                                    <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
                                     <xs:element ref="auc:RefrigerantChargeFactor" minOccurs="0"/>
                                     <xs:element ref="auc:ActiveDehumidification" minOccurs="0"/>
                                   </xs:sequence>
@@ -6608,6 +6609,7 @@
               <xs:element ref="auc:CoolingStageCapacity" minOccurs="0"/>
               <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
               <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+              <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
               <xs:element ref="auc:RefrigerantChargeFactor" minOccurs="0"/>
               <xs:element name="AbsorptionHeatSource" minOccurs="0">
                 <xs:annotation>
@@ -7887,6 +7889,7 @@
                                             </xs:complexType>
                                           </xs:element>
                                           <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                                          <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
                                         </xs:sequence>
                                       </xs:complexType>
                                     </xs:element>
@@ -8460,6 +8463,8 @@
                     </xs:complexType>
                   </xs:element>
                   <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                  <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
+                  <xs:element ref="auc:ReceiverCapacity" minOccurs="0"/>
                   <xs:element name="SuctionVaporTemperature" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. (°F)</xs:documentation>
@@ -12248,10 +12253,44 @@
         <xs:enumeration value="R744"/>
         <xs:enumeration value="R717"/>
         <xs:enumeration value="R718"/>
+        <xs:enumeration value="R32"/>
+        <xs:enumeration value="R407f"/>
+        <xs:enumeration value="R448a"/>
+        <xs:enumeration value="R449a"/>
+        <xs:enumeration value="R454a"/>
+        <xs:enumeration value="R454b"/>
+        <xs:enumeration value="R454c"/>
+        <xs:enumeration value="R507a"/>
+        <xs:enumeration value="R513a"/>
+        <xs:enumeration value="R1234ze"/>
         <xs:enumeration value="Other"/>
         <xs:enumeration value="Unknown"/>
       </xs:restriction>
     </xs:simpleType>
+  </xs:element>
+  <xs:element name="RefrigerantCharge">
+    <xs:annotation>
+      <xs:documentation>Total refrigerant charge of the system, including field-installed piping where listed. (lb)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReceiverCapacity">
+    <xs:annotation>
+      <xs:documentation>Refrigerant storage capacity of the liquid receiver. (lb)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
   </xs:element>
   <xs:element name="PremisesName" type="xs:string">
     <xs:annotation>
