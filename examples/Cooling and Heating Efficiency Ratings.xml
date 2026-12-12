@@ -1,0 +1,127 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<auc:BuildingSync xmlns:auc="http://buildingsync.net/schemas/bedes-auc/2019" version="2.7.0">
+  <auc:Facilities>
+    <auc:Facility ID="Facility-1">
+      <auc:Sites>
+        <auc:Site ID="Site-1">
+          <auc:Buildings>
+            <auc:Building ID="Building-1">
+              <auc:PremisesName>Example store, updated value lists</auc:PremisesName>
+            </auc:Building>
+          </auc:Buildings>
+        </auc:Site>
+      </auc:Sites>
+      <auc:Systems>
+        <auc:HVACSystems>
+          <auc:HVACSystem ID="HVACSystem-HP-1">
+            <auc:HeatingAndCoolingSystems>
+              <auc:HeatingSources>
+                <auc:HeatingSource ID="HeatingSource-HP-1">
+                  <auc:HeatingSourceType>
+                    <auc:HeatPump/>
+                  </auc:HeatingSourceType>
+                  <auc:AnnualHeatingEfficiencyValue>7.8</auc:AnnualHeatingEfficiencyValue>
+                  <auc:AnnualHeatingEfficiencyUnits>HSPF2</auc:AnnualHeatingEfficiencyUnits>
+                </auc:HeatingSource>
+              </auc:HeatingSources>
+              <auc:CoolingSources>
+                <auc:CoolingSource ID="CoolingSource-HP-1">
+                  <auc:CoolingSourceType>
+                    <auc:DX>
+                      <auc:DXSystemType>Split heat pump</auc:DXSystemType>
+                      </auc:DX>
+                  </auc:CoolingSourceType>
+                  <auc:AnnualCoolingEfficiencyValue>15.2</auc:AnnualCoolingEfficiencyValue>
+                  <auc:AnnualCoolingEfficiencyUnits>SEER2</auc:AnnualCoolingEfficiencyUnits>
+                </auc:CoolingSource>
+              </auc:CoolingSources>
+            </auc:HeatingAndCoolingSystems>
+          </auc:HVACSystem>
+          <auc:HVACSystem ID="HVACSystem-RTU-2">
+            <auc:HeatingAndCoolingSystems>
+              <auc:CoolingSources>
+                <auc:CoolingSource ID="CoolingSource-RTU-2">
+                  <auc:CoolingSourceType>
+                    <auc:DX>
+                      <auc:DXSystemType>Packaged/unitary direct expansion/RTU</auc:DXSystemType>
+                      </auc:DX>
+                  </auc:CoolingSourceType>
+                  <auc:AnnualCoolingEfficiencyValue>14.2</auc:AnnualCoolingEfficiencyValue>
+                  <auc:AnnualCoolingEfficiencyUnits>IEER</auc:AnnualCoolingEfficiencyUnits>
+                </auc:CoolingSource>
+              </auc:CoolingSources>
+            </auc:HeatingAndCoolingSystems>
+          </auc:HVACSystem>
+          <auc:HVACSystem ID="HVACSystem-Plant-1">
+            <auc:Plants>
+              <auc:CoolingPlants>
+                <auc:CoolingPlant ID="CoolingPlant-CH-1">
+                  <auc:Chiller>
+                    <auc:ChillerType>Vapor compression</auc:ChillerType>
+                    <auc:ChillerCompressorType>Centrifugal</auc:ChillerCompressorType>
+                    <auc:AnnualCoolingEfficiencyValue>0.56</auc:AnnualCoolingEfficiencyValue>
+                    <auc:AnnualCoolingEfficiencyUnits>kW/ton</auc:AnnualCoolingEfficiencyUnits>
+                    <auc:AdditionalCoolingEfficiencyRatings>
+                      <auc:AdditionalCoolingEfficiencyRating>
+                        <auc:AnnualCoolingEfficiencyValue>0.36</auc:AnnualCoolingEfficiencyValue>
+                        <auc:AnnualCoolingEfficiencyUnits>IPLV</auc:AnnualCoolingEfficiencyUnits>
+                      </auc:AdditionalCoolingEfficiencyRating>
+                      <auc:AdditionalCoolingEfficiencyRating>
+                        <auc:AnnualCoolingEfficiencyValue>0.39</auc:AnnualCoolingEfficiencyValue>
+                        <auc:AnnualCoolingEfficiencyUnits>NPLV</auc:AnnualCoolingEfficiencyUnits>
+                      </auc:AdditionalCoolingEfficiencyRating>
+                    </auc:AdditionalCoolingEfficiencyRatings>
+                    <auc:Capacity>300</auc:Capacity>
+                    <auc:CapacityUnits>Cooling ton</auc:CapacityUnits>
+                  </auc:Chiller>
+                  <auc:EquipmentID>CH-1</auc:EquipmentID>
+                </auc:CoolingPlant>
+              </auc:CoolingPlants>
+            </auc:Plants>
+          </auc:HVACSystem>
+          <auc:HVACSystem ID="HVACSystem-UH-1">
+            <auc:HeatingAndCoolingSystems>
+              <auc:Deliveries>
+                <auc:Delivery ID="Delivery-UH-1">
+                  <auc:DeliveryType>
+                    <auc:ZoneEquipment>
+                      <auc:FanBased>
+                        <auc:FanBasedDistributionType>
+                          <auc:FanCoil>
+                            </auc:FanCoil>
+                        </auc:FanBasedDistributionType>
+                      </auc:FanBased>
+                    </auc:ZoneEquipment>
+                  </auc:DeliveryType>
+                </auc:Delivery>
+              </auc:Deliveries>
+            </auc:HeatingAndCoolingSystems>
+          </auc:HVACSystem>
+        </auc:HVACSystems>
+        <auc:LightingSystems>
+          <auc:LightingSystem ID="LightingSystem-T">
+            </auc:LightingSystem>
+        </auc:LightingSystems>
+        <auc:RefrigerationSystems>
+          <auc:RefrigerationSystem ID="RefrigerationSystem-Rack-A">
+            <auc:RefrigerationSystemCategory>
+              <auc:CentralRefrigerationSystem>
+                </auc:CentralRefrigerationSystem>
+            </auc:RefrigerationSystemCategory>
+          </auc:RefrigerationSystem>
+        </auc:RefrigerationSystems>
+        <auc:PumpSystems>
+          <auc:PumpSystem ID="PumpSystem-HWP-1">
+            </auc:PumpSystem>
+          <auc:PumpSystem ID="PumpSystem-CHWP-1">
+            <auc:PumpApplication>Chilled Water</auc:PumpApplication>
+            </auc:PumpSystem>
+        </auc:PumpSystems>
+        <auc:FanSystems>
+          <auc:FanSystem ID="FanSystem-TF-1">
+            </auc:FanSystem>
+        </auc:FanSystems>
+      </auc:Systems>
+    </auc:Facility>
+  </auc:Facilities>
+</auc:BuildingSync>
