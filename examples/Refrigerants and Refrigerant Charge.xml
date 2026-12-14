@@ -92,6 +92,24 @@
           <auc:LightingSystem ID="LightingSystem-T">
             </auc:LightingSystem>
         </auc:LightingSystems>
+        <auc:DomesticHotWaterSystems>
+          <auc:DomesticHotWaterSystem ID="DomesticHotWaterSystem-HPWH-1">
+            <auc:DomesticHotWaterType>
+              <auc:StorageTank>
+                <auc:TankHeatingType>
+                  <auc:Indirect>
+                    <auc:IndirectTankHeatingSource>
+                      <auc:HeatPump>
+                        <auc:Refrigerant>R32</auc:Refrigerant>
+                        <auc:RefrigerantCharge auc:Source="Drawings">2.5</auc:RefrigerantCharge>
+                      </auc:HeatPump>
+                    </auc:IndirectTankHeatingSource>
+                  </auc:Indirect>
+                </auc:TankHeatingType>
+              </auc:StorageTank>
+            </auc:DomesticHotWaterType>
+          </auc:DomesticHotWaterSystem>
+        </auc:DomesticHotWaterSystems>
         <auc:RefrigerationSystems>
           <auc:RefrigerationSystem ID="RefrigerationSystem-Rack-A">
             <auc:RefrigerationSystemCategory>
