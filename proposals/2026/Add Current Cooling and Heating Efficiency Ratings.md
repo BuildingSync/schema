@@ -4,7 +4,7 @@
 
 This proposal:
 
-- adds `IEER`, `SEER2`, `EER2`, `IPLV` and `NPLV` to `auc:AnnualCoolingEfficiencyUnits`;
+- adds `IEER`, `SEER2`, `EER2`, and unit-qualified `IPLV` and `NPLV` values to `auc:AnnualCoolingEfficiencyUnits`;
 - adds `HSPF2` to `auc:AnnualHeatingEfficiencyUnits`;
 - adds an optional `auc:AdditionalCoolingEfficiencyRatings` list after each of the three references to `auc:AnnualCoolingEfficiencyUnits` (cooling sources, chillers and district chilled water), so that one piece of equipment can carry more than one cooling rating.
 
@@ -18,7 +18,7 @@ Chillers are rated at full load and at part load. A university chiller plant's s
 
 ## Implementation
 
-Under `auc:AnnualCoolingEfficiencyUnits`, add five values before `Other`. `IPLV` and `NPLV` carry documentation because their units depend on the chiller, as in AHRI Standard 550/590.
+Under `auc:AnnualCoolingEfficiencyUnits`, add seven values before `Other`. Each IPLV and NPLV value specifies its physical unit independently of condenser type or other ratings: kW/ton or Btu/Wh (the units of EER).
 
 ```xml
 <xs:element name="AnnualCoolingEfficiencyUnits">
@@ -34,14 +34,24 @@ Under `auc:AnnualCoolingEfficiencyUnits`, add five values before `Other`. `IPLV`
       <xs:enumeration value="IEER"/>
       <xs:enumeration value="SEER2"/>
       <xs:enumeration value="EER2"/>
-      <xs:enumeration value="IPLV">
+      <xs:enumeration value="IPLV (kW/ton)">
         <xs:annotation>
-          <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590: kW/ton for water-cooled chillers and EER for air-cooled chillers.</xs:documentation>
+          <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
         </xs:annotation>
       </xs:enumeration>
-      <xs:enumeration value="NPLV">
+      <xs:enumeration value="IPLV (Btu/Wh)">
         <xs:annotation>
-          <xs:documentation>Non-standard part-load value of a chiller, as defined in AHRI Standard 550/590: the integrated part-load value at the project's design conditions instead of standard rating conditions, in the same units as IPLV.</xs:documentation>
+          <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NPLV (kW/ton)">
+        <xs:annotation>
+          <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NPLV (Btu/Wh)">
+        <xs:annotation>
+          <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
         </xs:annotation>
       </xs:enumeration>
       <xs:enumeration value="Other"/>
@@ -99,11 +109,11 @@ Example (synthetic values):
     <auc:AdditionalCoolingEfficiencyRatings>
       <auc:AdditionalCoolingEfficiencyRating>
         <auc:AnnualCoolingEfficiencyValue>0.36</auc:AnnualCoolingEfficiencyValue>
-        <auc:AnnualCoolingEfficiencyUnits>IPLV</auc:AnnualCoolingEfficiencyUnits>
+        <auc:AnnualCoolingEfficiencyUnits>IPLV (kW/ton)</auc:AnnualCoolingEfficiencyUnits>
       </auc:AdditionalCoolingEfficiencyRating>
       <auc:AdditionalCoolingEfficiencyRating>
         <auc:AnnualCoolingEfficiencyValue>0.39</auc:AnnualCoolingEfficiencyValue>
-        <auc:AnnualCoolingEfficiencyUnits>NPLV</auc:AnnualCoolingEfficiencyUnits>
+        <auc:AnnualCoolingEfficiencyUnits>NPLV (kW/ton)</auc:AnnualCoolingEfficiencyUnits>
       </auc:AdditionalCoolingEfficiencyRating>
     </auc:AdditionalCoolingEfficiencyRatings>
     <auc:Capacity>300</auc:Capacity>

@@ -14074,14 +14074,24 @@
         <xs:enumeration value="IEER"/>
         <xs:enumeration value="SEER2"/>
         <xs:enumeration value="EER2"/>
-        <xs:enumeration value="IPLV">
+        <xs:enumeration value="IPLV (kW/ton)">
           <xs:annotation>
-            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590: kW/ton for water-cooled chillers and EER for air-cooled chillers.</xs:documentation>
+            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
           </xs:annotation>
         </xs:enumeration>
-        <xs:enumeration value="NPLV">
+        <xs:enumeration value="IPLV (Btu/Wh)">
           <xs:annotation>
-            <xs:documentation>Non-standard part-load value of a chiller, as defined in AHRI Standard 550/590: the integrated part-load value at the project's design conditions instead of standard rating conditions, in the same units as IPLV.</xs:documentation>
+            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="NPLV (kW/ton)">
+          <xs:annotation>
+            <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="NPLV (Btu/Wh)">
+          <xs:annotation>
+            <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
           </xs:annotation>
         </xs:enumeration>
         <xs:enumeration value="Other"/>
