@@ -318,6 +318,7 @@
                                       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                                      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                                       <xs:element ref="auc:Location" minOccurs="0"/>
                                       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                                       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
@@ -402,6 +403,7 @@
                                       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                                      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                                       <xs:element ref="auc:Location" minOccurs="0"/>
                                       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
                                       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
@@ -4126,6 +4128,8 @@
                               <xs:enumeration value="Add or upgrade BAS/EMS/EMCS"/>
                               <xs:enumeration value="Add or upgrade controls"/>
                               <xs:enumeration value="Convert pneumatic controls to DDC"/>
+                              <xs:enumeration value="Increase cooling setpoints"/>
+                              <xs:enumeration value="Decrease heating setpoints"/>
                               <xs:enumeration value="Upgrade operating protocols, calibration, and/or sequencing"/>
                               <xs:enumeration value="Other"/>
                             </xs:restriction>
@@ -4253,6 +4257,7 @@
                               <xs:enumeration value="Insulate foundation"/>
                               <xs:enumeration value="Add secondary window systems/attachments"/>
                               <xs:enumeration value="Install shading automation system"/>
+                              <xs:enumeration value="Increase window insulation"/>
                               <xs:enumeration value="Clean and/or repair"/>
                               <xs:enumeration value="Close elevator and/or stairwell shaft vents"/>
                               <xs:enumeration value="Other"/>
@@ -4289,6 +4294,7 @@
                               <xs:enumeration value="Replace steam traps with orifice plates"/>
                               <xs:enumeration value="Install steam condensate heat recovery"/>
                               <xs:enumeration value="Install leak detection system"/>
+                              <xs:enumeration value="Optimize hydronic heating"/>
                               <xs:enumeration value="Clean and/or repair"/>
                               <xs:enumeration value="Implement training and/or documentation"/>
                               <xs:enumeration value="Upgrade operating protocols, calibration, and/or sequencing"/>
@@ -5652,6 +5658,7 @@
                         <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                        <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
                       </xs:sequence>
@@ -5724,6 +5731,7 @@
                                     <xs:element ref="auc:CompressorStaging" minOccurs="0"/>
                                     <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
                                     <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                                    <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
                                     <xs:element ref="auc:RefrigerantChargeFactor" minOccurs="0"/>
                                     <xs:element ref="auc:ActiveDehumidification" minOccurs="0"/>
                                   </xs:sequence>
@@ -5771,6 +5779,7 @@
                         </xs:element>
                         <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
                         <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+                        <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
                         <xs:element ref="auc:Capacity" minOccurs="0"/>
                         <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
                         <xs:element ref="auc:NumberOfDiscreteCoolingStages" minOccurs="0"/>
@@ -5805,6 +5814,7 @@
                         <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                        <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                       </xs:sequence>
                       <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -5841,6 +5851,7 @@
                                               <xs:restriction base="xs:string">
                                                 <xs:enumeration value="Perimeter baseboard"/>
                                                 <xs:enumeration value="Chilled beam"/>
+                                                <xs:enumeration value="Fin-tube radiation"/>
                                                 <xs:enumeration value="Other"/>
                                                 <xs:enumeration value="Unknown"/>
                                               </xs:restriction>
@@ -5997,6 +6008,7 @@
                         <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                        <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:Location" minOccurs="0"/>
                         <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -6117,6 +6129,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -6380,6 +6393,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
     </xs:sequence>
@@ -6608,6 +6622,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -6672,6 +6687,7 @@
               <xs:element ref="auc:CoolingStageCapacity" minOccurs="0"/>
               <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
               <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+              <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
               <xs:element ref="auc:RefrigerantChargeFactor" minOccurs="0"/>
               <xs:element name="AbsorptionHeatSource" minOccurs="0">
                 <xs:annotation>
@@ -6703,6 +6719,7 @@
               </xs:element>
               <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
               <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+              <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
               <xs:element ref="auc:Capacity" minOccurs="0">
                 <xs:annotation>
                   <xs:documentation>Capacity of the system.</xs:documentation>
@@ -6745,6 +6762,7 @@
             <xs:sequence>
               <xs:element ref="auc:AnnualCoolingEfficiencyValue" minOccurs="0"/>
               <xs:element ref="auc:AnnualCoolingEfficiencyUnits" minOccurs="0"/>
+              <xs:element ref="auc:AdditionalCoolingEfficiencyRatings" minOccurs="0"/>
               <xs:element ref="auc:Capacity" minOccurs="0"/>
               <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
               <xs:element ref="auc:RatedCoolingSensibleHeatRatio" minOccurs="0"/>
@@ -6794,6 +6812,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -7087,6 +7106,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Manufacturer" minOccurs="0"/>
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
@@ -7367,6 +7387,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -7644,6 +7665,8 @@
             <xs:enumeration value="Recessed"/>
             <xs:enumeration value="Surface"/>
             <xs:enumeration value="Suspended"/>
+            <xs:enumeration value="Track"/>
+            <xs:enumeration value="Wall-mounted"/>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -7880,6 +7903,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="LightingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -7983,6 +8007,7 @@
                                             </xs:complexType>
                                           </xs:element>
                                           <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                                          <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
                                         </xs:sequence>
                                       </xs:complexType>
                                     </xs:element>
@@ -8412,6 +8437,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
     <xs:attribute ref="auc:Status"/>
@@ -8531,6 +8557,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="CookingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8572,6 +8599,8 @@
                     </xs:complexType>
                   </xs:element>
                   <xs:element ref="auc:Refrigerant" minOccurs="0"/>
+                  <xs:element ref="auc:RefrigerantCharge" minOccurs="0"/>
+                  <xs:element ref="auc:ReceiverCapacity" minOccurs="0"/>
                   <xs:element name="SuctionVaporTemperature" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. (°F)</xs:documentation>
@@ -8792,6 +8821,7 @@
                         <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+                        <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
                         <xs:element name="AntiSweatHeaterCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                         <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
                         <xs:element ref="auc:Location" minOccurs="0"/>
@@ -8843,6 +8873,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="RefrigerationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -8958,6 +8989,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="DishwasherSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9072,6 +9104,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="LaundrySystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9203,6 +9236,30 @@
             <xs:enumeration value="Potable Cold Water"/>
             <xs:enumeration value="Refrigerant"/>
             <xs:enumeration value="Air"/>
+            <xs:enumeration value="Heating Hot Water"/>
+            <xs:enumeration value="Heat Recovery"/>
+            <xs:enumeration value="Radiant"/>
+            <xs:enumeration value="Other"/>
+            <xs:enumeration value="Unknown"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="PumpType" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Physical type of pump.</xs:documentation>
+        </xs:annotation>
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="In-line"/>
+            <xs:enumeration value="Circulator"/>
+            <xs:enumeration value="End suction"/>
+            <xs:enumeration value="Split case"/>
+            <xs:enumeration value="Vertical turbine"/>
+            <xs:enumeration value="Base-mounted">
+              <xs:annotation>
+                <xs:documentation>Pump and motor mounted together on a base, such as a frame-mounted end-suction or split-case pump, where the schedule gives only the mounting.</xs:documentation>
+              </xs:annotation>
+            </xs:enumeration>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -9232,6 +9289,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="PumpSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
     </xs:sequence>
@@ -9356,6 +9414,8 @@
             <xs:enumeration value="Supply"/>
             <xs:enumeration value="Return"/>
             <xs:enumeration value="Exhaust"/>
+            <xs:enumeration value="Transfer"/>
+            <xs:enumeration value="Relief"/>
             <xs:enumeration value="Other"/>
             <xs:enumeration value="Unknown"/>
           </xs:restriction>
@@ -9457,6 +9517,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="FanSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9604,6 +9665,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="MotorSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -9692,6 +9754,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="HeatRecoverySystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
@@ -9923,6 +9986,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -10103,6 +10167,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -10369,6 +10434,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -10873,6 +10939,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="FenestrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
@@ -11003,6 +11070,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -11257,6 +11325,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
       <xs:element ref="auc:Location" minOccurs="0"/>
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
@@ -11349,6 +11418,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="CriticalITSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11441,6 +11511,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="PlugElectricLoadCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11526,6 +11597,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="ProcessGasElectricLoadCondition" type="auc:EquipmentCondition" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
@@ -11617,6 +11689,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
     <xs:attribute ref="auc:Status"/>
@@ -11923,6 +11996,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="OnsiteStorageTransmissionGenerationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
     </xs:sequence>
@@ -12051,6 +12125,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="PoolCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
       <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
@@ -12162,6 +12237,7 @@
       <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
       <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
       <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="WaterSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
     </xs:sequence>
@@ -12528,10 +12604,44 @@
         <xs:enumeration value="R744"/>
         <xs:enumeration value="R717"/>
         <xs:enumeration value="R718"/>
+        <xs:enumeration value="R32"/>
+        <xs:enumeration value="R407f"/>
+        <xs:enumeration value="R448a"/>
+        <xs:enumeration value="R449a"/>
+        <xs:enumeration value="R454a"/>
+        <xs:enumeration value="R454b"/>
+        <xs:enumeration value="R454c"/>
+        <xs:enumeration value="R507a"/>
+        <xs:enumeration value="R513a"/>
+        <xs:enumeration value="R1234ze"/>
         <xs:enumeration value="Other"/>
         <xs:enumeration value="Unknown"/>
       </xs:restriction>
     </xs:simpleType>
+  </xs:element>
+  <xs:element name="RefrigerantCharge">
+    <xs:annotation>
+      <xs:documentation>Total refrigerant charge of the system, including field-installed piping where listed. (lb)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ReceiverCapacity">
+    <xs:annotation>
+      <xs:documentation>Refrigerant storage capacity of the liquid receiver. (lb)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
   </xs:element>
   <xs:element name="PremisesName" type="xs:string">
     <xs:annotation>
@@ -14286,6 +14396,7 @@
         <xs:enumeration value="AFUE"/>
         <xs:enumeration value="HSPF"/>
         <xs:enumeration value="Thermal Efficiency"/>
+        <xs:enumeration value="HSPF2"/>
         <xs:enumeration value="Other"/>
         <xs:enumeration value="Unknown"/>
       </xs:restriction>
@@ -14436,9 +14547,52 @@
         <xs:enumeration value="EER"/>
         <xs:enumeration value="SEER"/>
         <xs:enumeration value="kW/ton"/>
+        <xs:enumeration value="IEER"/>
+        <xs:enumeration value="SEER2"/>
+        <xs:enumeration value="EER2"/>
+        <xs:enumeration value="IPLV (kW/ton)">
+          <xs:annotation>
+            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="IPLV (Btu/Wh)">
+          <xs:annotation>
+            <xs:documentation>Integrated part-load value of a chiller, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="NPLV (kW/ton)">
+          <xs:annotation>
+            <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (kW/ton)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
+        <xs:enumeration value="NPLV (Btu/Wh)">
+          <xs:annotation>
+            <xs:documentation>Non-standard part-load value of a chiller at the project's design conditions, as defined in AHRI Standard 550/590. (Btu/Wh)</xs:documentation>
+          </xs:annotation>
+        </xs:enumeration>
         <xs:enumeration value="Other"/>
       </xs:restriction>
     </xs:simpleType>
+  </xs:element>
+  <xs:element name="AdditionalCoolingEfficiencyRatings">
+    <xs:annotation>
+      <xs:documentation>Further cooling efficiency ratings of the same equipment, such as part-load ratings (IEER, IPLV or NPLV) listed alongside a full-load rating. Record the primary rating in Annual Cooling Efficiency Value and Annual Cooling Efficiency Units.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="AdditionalCoolingEfficiencyRating" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>One further cooling efficiency rating, as a value and the measure it is expressed in.</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="auc:AnnualCoolingEfficiencyValue"/>
+              <xs:element ref="auc:AnnualCoolingEfficiencyUnits"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
   </xs:element>
   <xs:element name="WaterCooledCondenserFlowControl">
     <xs:annotation>
@@ -14819,6 +14973,8 @@
                   <xs:enumeration value="Fan coil 2 pipe"/>
                   <xs:enumeration value="Fan coil 4 pipe"/>
                   <xs:enumeration value="VRF terminal units"/>
+                  <xs:enumeration value="Unit heater"/>
+                  <xs:enumeration value="Cabinet unit heater"/>
                   <xs:enumeration value="Other"/>
                   <xs:enumeration value="Unknown"/>
                 </xs:restriction>
@@ -15461,6 +15617,7 @@
       <xs:enumeration value="PROFIBUS FMS"/>
       <xs:enumeration value="X10"/>
       <xs:enumeration value="ZigBee"/>
+      <xs:enumeration value="LoRaWAN"/>
       <xs:enumeration value="Other"/>
       <xs:enumeration value="Unknown"/>
       <xs:enumeration value="None"/>
@@ -17873,6 +18030,209 @@
   <xs:element name="EquipmentID" type="xs:string">
     <xs:annotation>
       <xs:documentation>Identifier for the equipment.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="ElectricalCharacteristics">
+    <xs:annotation>
+      <xs:documentation>Electrical nameplate and connection data for the asset, as listed on its nameplate, equipment schedule or electrical connection schedule.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element ref="auc:RatedVoltage" minOccurs="0"/>
+        <xs:element ref="auc:PhaseCount" minOccurs="0"/>
+        <xs:element ref="auc:RatedFrequency" minOccurs="0"/>
+        <xs:element ref="auc:MinimumCircuitAmpacity" minOccurs="0"/>
+        <xs:element ref="auc:MaximumOvercurrentProtection" minOccurs="0"/>
+        <xs:element ref="auc:RatedCurrents" minOccurs="0"/>
+        <xs:element ref="auc:RatedInputPower" minOccurs="0"/>
+        <xs:element ref="auc:RatedInputPowerUnits" minOccurs="0"/>
+        <xs:element ref="auc:MotorControl" minOccurs="0"/>
+        <xs:element ref="auc:DisconnectType" minOccurs="0"/>
+        <xs:element ref="auc:BackupPowerConnected" minOccurs="0"/>
+        <xs:element ref="auc:PanelCircuitReference" minOccurs="0"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RatedVoltage">
+    <xs:annotation>
+      <xs:documentation>Rated supply voltage of the asset, for example 460 for equipment scheduled as 460/3/60. For dual-voltage equipment, use the voltage of the circuit that serves it. (V)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PhaseCount">
+    <xs:annotation>
+      <xs:documentation>Number of phases of the electrical supply to the asset, for example 3 for equipment scheduled as 460/3/60.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="1"/>
+        <xs:enumeration value="3"/>
+        <xs:enumeration value="Other"/>
+        <xs:enumeration value="Unknown"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="RatedFrequency">
+    <xs:annotation>
+      <xs:documentation>Rated frequency of the electrical supply to the asset, usually 60 in North America. (Hz)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MinimumCircuitAmpacity">
+    <xs:annotation>
+      <xs:documentation>Minimum circuit ampacity (MCA) of the asset, the smallest current rating allowed for the conductors that supply it. (A)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="MaximumOvercurrentProtection">
+    <xs:annotation>
+      <xs:documentation>Maximum overcurrent protection (MOCP or MOPD) of the asset, the largest fuse or circuit breaker allowed on the circuit that supplies it. (A)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RatedCurrents">
+    <xs:annotation>
+      <xs:documentation>Rated currents listed for the asset or its components, such as compressor rated-load amps, fan full-load amps, and heater or defrost amps.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="RatedCurrent" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>One rated current of the asset or one of its components. (A)</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="auc:RatedCurrentComponent" minOccurs="0"/>
+              <xs:element ref="auc:RatedCurrentType" minOccurs="0"/>
+              <xs:element ref="auc:RatedCurrentValue"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RatedCurrentComponent" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Component to which the rated current applies, identified by a component name or label, such as Compressor 1 or Fan motor.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="RatedCurrentType">
+    <xs:annotation>
+      <xs:documentation>Basis of a rated current.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="Full-load"/>
+        <xs:enumeration value="Rated-load"/>
+        <xs:enumeration value="Locked-rotor"/>
+        <xs:enumeration value="Nameplate"/>
+        <xs:enumeration value="Other"/>
+        <xs:enumeration value="Unknown"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="RatedCurrentValue">
+    <xs:annotation>
+      <xs:documentation>Value of a rated current. (A)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RatedInputPower">
+    <xs:annotation>
+      <xs:documentation>Rated electrical input power of the asset, such as the connected load on an electrical connection schedule. Units are given by Rated Input Power Units.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RatedInputPowerUnits">
+    <xs:annotation>
+      <xs:documentation>Units for Rated Input Power.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="W"/>
+        <xs:enumeration value="kW"/>
+        <xs:enumeration value="VA"/>
+        <xs:enumeration value="kVA"/>
+        <xs:enumeration value="Other"/>
+        <xs:enumeration value="Unknown"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="MotorControl">
+    <xs:annotation>
+      <xs:documentation>How the motors of the asset are started or their speed controlled, as listed on equipment and electrical schedules. Pump systems also record speed control in Pump Control Type.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="Across-the-line starter"/>
+        <xs:enumeration value="Soft starter"/>
+        <xs:enumeration value="Variable-frequency drive"/>
+        <xs:enumeration value="Electronically commutated motor"/>
+        <xs:enumeration value="Integral starter"/>
+        <xs:enumeration value="Other"/>
+        <xs:enumeration value="Unknown"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="DisconnectType">
+    <xs:annotation>
+      <xs:documentation>Type of disconnecting means for the asset, as listed on equipment and electrical schedules.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="Non-fused"/>
+        <xs:enumeration value="Fused"/>
+        <xs:enumeration value="Unit-mounted"/>
+        <xs:enumeration value="Manual motor starter"/>
+        <xs:enumeration value="Other"/>
+        <xs:enumeration value="Unknown"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="BackupPowerConnected" type="xs:boolean">
+    <xs:annotation>
+      <xs:documentation>True if the asset is served by a backup power source, such as a generator or uninterruptible power supply.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="PanelCircuitReference" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Panel and circuit numbers that supply the asset, as written on the drawings, for example "RP-1 1,3,5".</xs:documentation>
     </xs:annotation>
   </xs:element>
   <xs:element name="MeasureSavingsAnalysis">

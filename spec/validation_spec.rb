@@ -153,6 +153,29 @@ RSpec.describe 'Validate Examples' do
     expect(total_errors).to eq 0
   end
 
+  it 'requires explicit units for chiller part-load ratings' do
+    doc = load_example('examples/Cooling and Heating Efficiency Ratings.xml')
+    chiller = doc.at_xpath('//auc:Chiller', auc_ns)
+    chiller.at_xpath('auc:AnnualCoolingEfficiencyValue', auc_ns).remove
+    primary_units = chiller.at_xpath('auc:AnnualCoolingEfficiencyUnits', auc_ns)
+    additional_units = chiller.xpath('auc:AdditionalCoolingEfficiencyRatings/auc:AdditionalCoolingEfficiencyRating/auc:AnnualCoolingEfficiencyUnits', auc_ns)
+
+    ['IPLV (kW/ton)', 'IPLV (Btu/Wh)', 'NPLV (kW/ton)', 'NPLV (Btu/Wh)'].each do |units|
+      primary_units.content = units
+      additional_units.each { |node| node.content = units }
+      expect_valid(doc)
+    end
+
+    ['IPLV', 'NPLV'].each do |units|
+      primary_units.content = units
+      expect_invalid(doc)
+      primary_units.content = 'kW/ton'
+      additional_units.first.content = units
+      expect_invalid(doc)
+      additional_units.first.content = 'IPLV (kW/ton)'
+    end
+  end
+
   it 'keeps issue 356 patch structure and cardinality constraints' do
     schema_doc = Nokogiri::XML(File.read('BuildingSync.xsd'))
 
