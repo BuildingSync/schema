@@ -35,6 +35,7 @@ The following table lists all elements that require an `IDREF` attribute, and an
 | DoorID | Door | BuildingSync/Facilities/Facility/Systems/FenestrationSystems/FenestrationSystem/FenestrationType/Door |
 | ExteriorFloorID | ExteriorFloorSystem | BuildingSync/Facilities/Facility/Systems/ExteriorFloorSystems/ExteriorFloorSystem |
 | LinkedFacilityID | Facility | BuildingSync/Facilities/Facility |
+| DocumentReference | File | BuildingSync/Facilities/Facility/Files/File |
 | FoundationID | FoundationSystem | BuildingSync/Facilities/Facility/Systems/FoundationSystems/FoundationSystem |
 | SourceHeatingPlantID\* | HeatingPlant | BuildingSync/Facilities/Facility/Systems/HVACSystems/HVACSystem/Plants/HeatingPlants/HeatingPlant |
 | LinkedHeatingPlantID\* | HeatingPlant | BuildingSync/Facilities/Facility/Systems/HVACSystems/HVACSystem/Plants/HeatingPlants/HeatingPlant |

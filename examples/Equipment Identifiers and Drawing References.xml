@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<auc:BuildingSync xmlns:auc="http://buildingsync.net/schemas/bedes-auc/2019" version="2.7.0">
+  <auc:Facilities>
+    <auc:Facility ID="Facility-1">
+      <auc:Sites>
+        <auc:Site ID="Site-1">
+          <auc:Buildings>
+            <auc:Building ID="Building-1">
+              <auc:PremisesName>Example store, labels, notes and links</auc:PremisesName>
+            </auc:Building>
+          </auc:Buildings>
+        </auc:Site>
+      </auc:Sites>
+      <auc:Systems>
+        <auc:HVACSystems>
+          <auc:HVACSystem ID="HVACSystem-RTU-3" auc:Status="Proposed">
+            <auc:Location>Roof</auc:Location>
+            <auc:LocationDescription>Roof above sales floor, grid C-4</auc:LocationDescription>
+            <auc:EquipmentID>RTU-3</auc:EquipmentID>
+            <auc:EquipmentIdentifiers>
+              <auc:EquipmentIdentifier>
+                <auc:EquipmentIdentifierLabel>Control system name</auc:EquipmentIdentifierLabel>
+                <auc:IdentifierValue>AHU_RTU3</auc:IdentifierValue>
+              </auc:EquipmentIdentifier>
+              <auc:EquipmentIdentifier>
+                <auc:EquipmentIdentifierLabel>Asset tag</auc:EquipmentIdentifierLabel>
+                <auc:IdentifierValue>A-10442</auc:IdentifierValue>
+              </auc:EquipmentIdentifier>
+            </auc:EquipmentIdentifiers>
+            <auc:DocumentReferences>
+              <auc:DocumentReference IDref="File-Mechanical-Drawings">
+                <auc:SheetNumber>M-601</auc:SheetNumber>
+                <auc:TableTitle>Rooftop Unit Schedule</auc:TableTitle>
+                <auc:RowLabel>RTU-3</auc:RowLabel>
+              </auc:DocumentReference>
+            </auc:DocumentReferences>
+            <auc:EquipmentNotes>Provide factory-mounted disconnect and roof curb.</auc:EquipmentNotes>
+            <auc:OperatingWeight auc:Source="Drawings">2450</auc:OperatingWeight>
+            <auc:EquipmentLength auc:Source="Drawings">120</auc:EquipmentLength>
+            <auc:EquipmentWidth auc:Source="Drawings">60</auc:EquipmentWidth>
+            <auc:EquipmentHeight auc:Source="Drawings">48</auc:EquipmentHeight>
+          </auc:HVACSystem>
+        </auc:HVACSystems>
+      </auc:Systems>
+      <auc:Files>
+        <auc:File ID="File-Mechanical-Drawings">
+          <auc:FileName>Mechanical drawings, issued for construction.pdf</auc:FileName>
+          <auc:FileContentType>application/pdf</auc:FileContentType>
+          <auc:FileURL>https://example.com/project/mechanical-drawings.pdf</auc:FileURL>
+        </auc:File>
+      </auc:Files>
+    </auc:Facility>
+  </auc:Facilities>
+</auc:BuildingSync>
