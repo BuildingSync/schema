@@ -45,6 +45,7 @@ The following table lists all elements that require an `IDREF` attribute, and an
 | MeasureID | Measure | BuildingSync/Facilities/Facility/Measures/Measure |
 | BaselinePeriodModelID | Model | BuildingSync/Facilities/Facility/Reports/Report/Scenarios/Scenario/ScenarioType/DerivedModel/Models/Model |
 | ReportingPeriodModelID | Model | BuildingSync/Facilities/Facility/Reports/Report/Scenarios/Scenario/ScenarioType/DerivedModel/Models/Model |
+| CentralRefrigerationSystemID | RefrigerationSystem | BuildingSync/Facilities/Facility/Systems/RefrigerationSystems/RefrigerationSystem |
 | ParentResourceUseID | ResourceUse | BuildingSync/Facilities/Facility/Reports/Report/Scenarios/Scenario/ResourceUses/ResourceUse |
 | ResourceUseID | ResourceUse | BuildingSync/Facilities/Facility/Reports/Report/Scenarios/Scenario/ResourceUses/ResourceUse |
 | RoofID | RoofSystem | BuildingSync/Facilities/Facility/Systems/RoofSystems/RoofSystem |
@@ -62,6 +63,7 @@ The following table lists all elements that require an `IDREF` attribute, and an
 | LinkedSpaceID | Space | BuildingSync/Facilities/Facility/Sites/Site/Buildings/Building/Sections/Section/ThermalZones/ThermalZone/Spaces/Space |
 | SpaceID | Space | BuildingSync/Facilities/Facility/Sites/Site/Buildings/Building/Sections/Section/ThermalZones/ThermalZone/Spaces/Space |
 | MakeupAirSourceID\* | Space | BuildingSync/Facilities/Facility/Sites/Site/Buildings/Building/Sections/Section/ThermalZones/ThermalZone/Spaces/Space |
+| SuctionGroupID | SuctionGroup | BuildingSync/Facilities/Facility/Systems/RefrigerationSystems/RefrigerationSystem/RefrigerationSystemCategory/CentralRefrigerationSystem/SuctionGroups/SuctionGroup |
 | TenantID | Tenant | BuildingSync/Facilities/Facility/Tenants/Tenant |
 | LinkedThermalZoneID | ThermalZone | BuildingSync/Facilities/Facility/Sites/Site/Buildings/Building/Sections/Section/ThermalZones/ThermalZone |
 | ThermalZoneID | ThermalZone | BuildingSync/Facilities/Facility/Sites/Site/Buildings/Building/Sections/Section/ThermalZones/ThermalZone |
