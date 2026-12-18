@@ -177,7 +177,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="DemandLoad" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule, for example under NFPA 70 (National Electrical Code) Article 220. (kVA)</xs:documentation>
+        <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule.</xs:documentation>
       </xs:annotation>
       <xs:complexType>
         <xs:simpleContent>
