@@ -74,7 +74,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="DistributionVoltage" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Nominal line-to-line voltage of the circuits that the equipment distributes, for example 208 for a 208Y/120 V panelboard. For a transformer, the secondary voltage. The voltage that supplies the equipment, such as the primary voltage of a transformer, is given in Electrical Characteristics. (V)</xs:documentation>
+        <xs:documentation>Nominal line-to-line voltage of the circuits that the equipment distributes. For a transformer, the secondary voltage. The voltage that supplies the equipment, such as the primary voltage of a transformer, is given in Electrical Characteristics. (V)</xs:documentation>
       </xs:annotation>
       <xs:complexType>
         <xs:simpleContent>
