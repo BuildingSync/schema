@@ -5,7 +5,7 @@
 This proposal adds electrical distribution equipment to BuildingSync as a new asset type, `auc:ElectricalDistributionSystemType`, in a new optional collection, `auc:Systems/auc:ElectricalDistributionSystems`. It covers switchboards, switchgear, panelboards, motor control centers, transformers, transfer switches, enclosed breakers, disconnect switches and busway. Each piece of equipment records:
 
 - its type, and whether it is the service entrance equipment;
-- the voltage and configuration of the circuits it distributes, for example 208Y/120 V, three-phase four-wire;
+- the voltage and configuration of the circuits it distributes;
 - its bus rating, main device type and rating, and short-circuit current rating;
 - for a transformer, its kVA rating;
 - the connected load and demand load from its schedule;
