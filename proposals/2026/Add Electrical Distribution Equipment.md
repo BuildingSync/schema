@@ -239,7 +239,7 @@ Add this global element, and insert a reference to it in `auc:ElectricalCharacte
 ```xml
 <xs:element name="ElectricalDistributionSystemID">
   <xs:annotation>
-    <xs:documentation>ID number of the electrical distribution equipment, such as a panelboard or switchboard, that supplies the asset. For distribution equipment, the equipment that feeds it. Use one element for each source, for example for both sources of a transfer switch.</xs:documentation>
+    <xs:documentation>ID number of the electrical distribution equipment, such as a panelboard or switchboard, that supplies the asset. For distribution equipment, the equipment that feeds it. Use one element for each source</xs:documentation>
   </xs:annotation>
   <xs:complexType>
     <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
