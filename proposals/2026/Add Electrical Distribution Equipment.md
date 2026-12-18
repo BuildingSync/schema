@@ -141,7 +141,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="ShortCircuitCurrentRating" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings, for example 65 for 65,000 AIC. (kA)</xs:documentation>
+        <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings</xs:documentation>
       </xs:annotation>
       <xs:complexType>
         <xs:simpleContent>
