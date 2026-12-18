@@ -86,7 +86,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="VoltageConfiguration" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Phase and wire configuration of the circuits that the equipment distributes. For example, a panelboard scheduled as 208Y/120 V, 3 phase, 4 wire is a three-phase four-wire wye. For a transformer, the configuration of the secondary.</xs:documentation>
+        <xs:documentation>Phase and wire configuration of the circuits that the equipment distributes. For a transformer, the configuration of the secondary.</xs:documentation>
       </xs:annotation>
       <xs:simpleType>
         <xs:restriction base="xs:string">
