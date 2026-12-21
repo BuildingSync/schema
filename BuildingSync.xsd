@@ -231,6 +231,16 @@
                               </xs:sequence>
                             </xs:complexType>
                           </xs:element>
+                          <xs:element name="ElectricalDistributionSystems" minOccurs="0">
+                            <xs:annotation>
+                              <xs:documentation>Electrical distribution equipment, such as switchboards, panelboards, transformers and transfer switches.</xs:documentation>
+                            </xs:annotation>
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element name="ElectricalDistributionSystem" type="auc:ElectricalDistributionSystemType" maxOccurs="unbounded"/>
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
                           <xs:element name="Pools" minOccurs="0">
                             <xs:complexType>
                               <xs:sequence>
@@ -311,6 +321,7 @@
                                       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                                       <xs:element name="AirInfiltrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                                      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                                       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -396,6 +407,7 @@
                                       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                                       <xs:element name="WaterInfiltrationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                                      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                                       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                                       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -4023,6 +4035,7 @@
             <xs:enumeration value="Process Load"/>
             <xs:enumeration value="Conveyance"/>
             <xs:enumeration value="Onsite Storage, Transmission, Generation"/>
+            <xs:enumeration value="Electrical Distribution"/>
             <xs:enumeration value="Pool"/>
             <xs:enumeration value="Water Use"/>
             <xs:enumeration value="Other"/>
@@ -5651,6 +5664,7 @@
                         <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                         <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -5808,6 +5822,7 @@
                         <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                         <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -6003,6 +6018,7 @@
                         <xs:element ref="auc:Quantity" minOccurs="0"/>
                         <xs:element name="DeliveryCondition" type="auc:EquipmentCondition" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                         <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -6125,6 +6141,7 @@
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element name="HVACSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -6389,6 +6406,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="DuctSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -6618,6 +6636,7 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -6809,6 +6828,7 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -7104,6 +7124,7 @@
       </xs:element>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -7386,6 +7407,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -7902,6 +7924,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -8436,6 +8459,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -8557,6 +8581,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -8610,7 +8635,7 @@
                   <xs:element ref="auc:ReceiverCapacity" minOccurs="0"/>
                   <xs:element name="SuctionVaporTemperature" minOccurs="0">
                     <xs:annotation>
-                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. (°F)</xs:documentation>
+                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. The design saturated suction temperature of each suction group is in Saturated Suction Temperature. (°F)</xs:documentation>
                     </xs:annotation>
                     <xs:complexType>
                       <xs:simpleContent>
@@ -8654,7 +8679,10 @@
                       </xs:simpleContent>
                     </xs:complexType>
                   </xs:element>
-                  <xs:element name="RefrigerationCompressor" minOccurs="0">
+                  <xs:element name="RefrigerationCompressor" minOccurs="0" maxOccurs="unbounded">
+                    <xs:annotation>
+                      <xs:documentation>A compressor of the system, or a set of identical compressors. Repeat for each compressor or set.</xs:documentation>
+                    </xs:annotation>
                     <xs:complexType>
                       <xs:sequence>
                         <xs:element name="RefrigerationCompressorType" minOccurs="0">
@@ -8703,11 +8731,59 @@
                             <xs:documentation>True if a crankcase heater is used to prevent condensation when the unit is off.</xs:documentation>
                           </xs:annotation>
                         </xs:element>
+                        <xs:element ref="auc:Quantity" minOccurs="0"/>
+                        <xs:element ref="auc:Manufacturer" minOccurs="0"/>
+                        <xs:element ref="auc:ModelNumber" minOccurs="0"/>
+                        <xs:element ref="auc:Capacity" minOccurs="0">
+                          <xs:annotation>
+                            <xs:documentation>Capacity of each compressor at its design conditions, such as the saturated suction temperature of its suction group.</xs:documentation>
+                          </xs:annotation>
+                        </xs:element>
+                        <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
+                        <xs:element ref="auc:SuctionGroupID" minOccurs="0"/>
                       </xs:sequence>
                       <xs:attribute name="ID" type="xs:ID" use="required"/>
                     </xs:complexType>
                   </xs:element>
                   <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
+                  <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                  <xs:element name="SuctionGroups" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Suction groups of the system. A suction group is a set of compressors that run at one suction temperature and serve the cases and walk-ins connected to it.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="SuctionGroup" maxOccurs="unbounded">
+                          <xs:annotation>
+                            <xs:documentation>One suction group of the system. Compressors, cases and walk-ins link to it with Suction Group ID.</xs:documentation>
+                          </xs:annotation>
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element name="SuctionGroupName" type="xs:string" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Name or tag of the suction group, as written on the drawings.</xs:documentation>
+                                </xs:annotation>
+                              </xs:element>
+                              <xs:element name="SaturatedSuctionTemperature" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Design saturated suction temperature of the suction group: the saturation temperature of the refrigerant at the suction pressure. Suction Vapor Temperature, on the system, is the temperature of the vapor returning to the compressors. (°F)</xs:documentation>
+                                </xs:annotation>
+                                <xs:complexType>
+                                  <xs:simpleContent>
+                                    <xs:extension base="xs:decimal">
+                                      <xs:attribute ref="auc:Source"/>
+                                    </xs:extension>
+                                  </xs:simpleContent>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                            </xs:sequence>
+                            <xs:attribute name="ID" type="xs:ID" use="required"/>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
@@ -8821,6 +8897,7 @@
                         <xs:element ref="auc:Manufacturer" minOccurs="0"/>
                         <xs:element ref="auc:ModelNumber" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+                        <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
                         <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
                         <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -8854,6 +8931,179 @@
                       </xs:simpleContent>
                     </xs:complexType>
                   </xs:element>
+                  <xs:element name="CentralRefrigerationSystemID" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>ID number of the refrigeration system, such as a compressor rack or a remote condensing unit, that serves the case or walk-in. It points to a Refrigeration System whose category is Central Refrigeration System.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element ref="auc:SuctionGroupID" minOccurs="0"/>
+                  <xs:element name="RefrigerationCircuit" type="xs:string" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Circuit of the refrigeration system that serves the case or walk-in, as written on the drawings.</xs:documentation>
+                    </xs:annotation>
+                  </xs:element>
+                  <xs:element name="RefrigeratedCaseFamily" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used to name its equipment classes in 10 CFR 431.66. The family includes whether the case has doors and how it is oriented, so Refrigerated Case Doors and Case Door Orientation, when given, should agree with it. Walk-ins are described by Door Configuration instead.</xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:enumeration value="Vertical open"/>
+                        <xs:enumeration value="Semivertical open"/>
+                        <xs:enumeration value="Horizontal open"/>
+                        <xs:enumeration value="Vertical closed transparent"/>
+                        <xs:enumeration value="Vertical closed solid"/>
+                        <xs:enumeration value="Horizontal closed transparent"/>
+                        <xs:enumeration value="Horizontal closed solid"/>
+                        <xs:enumeration value="Service over counter"/>
+                        <xs:enumeration value="Pull-down"/>
+                        <xs:enumeration value="Other"/>
+                        <xs:enumeration value="Unknown"/>
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NumberOfCaseDoors" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Number of doors on the case or walk-in, such as glass reach-in doors.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:integer">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="CaseTemperature" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Design air temperature that the case or walk-in maintains, as listed on its schedule, such as the discharge air temperature of a case or the box temperature of a walk-in. (°F)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="EvaporatorTemperature" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Design saturated evaporating temperature of the case or walk-in. (°F)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                  <xs:element name="ExpansionValveType" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Type of expansion device that feeds refrigerant to the evaporator.</xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:enumeration value="Thermostatic"/>
+                        <xs:enumeration value="Electronic"/>
+                        <xs:enumeration value="Capillary tube"/>
+                        <xs:enumeration value="Fixed orifice"/>
+                        <xs:enumeration value="Other"/>
+                        <xs:enumeration value="Unknown"/>
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DefrostingCyclesPerDay" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Number of scheduled defrost cycles per day.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:integer">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="DefrostingDuration" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Duration of each scheduled defrost cycle, or its fail-safe time if only that is given. (min)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="DefrostingHeaterPower" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Total real power of the electric defrost heaters of the case or walk-in. (W)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="EvaporatorFanPower" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Total real power of the evaporator fans of the case or walk-in. (W)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="UnitCoolers" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Unit coolers (evaporators) of a walk-in or other refrigerated room.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="UnitCooler" maxOccurs="unbounded">
+                          <xs:annotation>
+                            <xs:documentation>A unit cooler, or a set of identical unit coolers.</xs:documentation>
+                          </xs:annotation>
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element ref="auc:Quantity" minOccurs="0"/>
+                              <xs:element ref="auc:Manufacturer" minOccurs="0"/>
+                              <xs:element ref="auc:ModelNumber" minOccurs="0"/>
+                              <xs:element ref="auc:Capacity" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Capacity of each unit cooler at its design conditions.</xs:documentation>
+                                </xs:annotation>
+                              </xs:element>
+                              <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
+                              <xs:element name="UnitCoolerAirFlowRate" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Airflow of each unit cooler. (cfm)</xs:documentation>
+                                </xs:annotation>
+                                <xs:complexType>
+                                  <xs:simpleContent>
+                                    <xs:extension base="xs:decimal">
+                                      <xs:attribute ref="auc:Source"/>
+                                    </xs:extension>
+                                  </xs:simpleContent>
+                                </xs:complexType>
+                              </xs:element>
+                            </xs:sequence>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
@@ -8873,6 +9123,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -8990,6 +9241,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -9105,6 +9357,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -9302,6 +9555,7 @@
       <xs:element ref="auc:LinkedSystemIDs" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -9531,6 +9785,7 @@
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -9679,6 +9934,7 @@
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -9768,6 +10024,7 @@
       <xs:element ref="auc:LocationDescription" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -10001,6 +10258,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="WallSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -10182,6 +10440,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="CeilingSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -10449,6 +10708,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="RoofSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -10954,6 +11214,7 @@
       <xs:element ref="auc:ModelNumber" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11085,6 +11346,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element name="ExteriorFloorSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11340,6 +11602,7 @@
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element name="FoundationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11433,6 +11696,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11526,6 +11790,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11612,6 +11877,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -11704,6 +11970,7 @@
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -12011,6 +12278,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -12021,6 +12289,180 @@
       <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
       <xs:element name="OnsiteStorageTransmissionGenerationSystemCondition" type="auc:EquipmentCondition" minOccurs="0"/>
       <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
+    </xs:sequence>
+    <xs:attribute name="ID" type="xs:ID" use="required"/>
+    <xs:attribute ref="auc:Status"/>
+  </xs:complexType>
+  <xs:complexType name="ElectricalDistributionSystemType">
+    <xs:sequence>
+      <xs:element name="ElectricalDistributionEquipmentType" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Type of electrical distribution equipment.</xs:documentation>
+        </xs:annotation>
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="Switchboard"/>
+            <xs:enumeration value="Switchgear"/>
+            <xs:enumeration value="Panelboard"/>
+            <xs:enumeration value="Motor control center"/>
+            <xs:enumeration value="Dry-type transformer"/>
+            <xs:enumeration value="Liquid-immersed transformer"/>
+            <xs:enumeration value="Automatic transfer switch"/>
+            <xs:enumeration value="Manual transfer switch"/>
+            <xs:enumeration value="Enclosed circuit breaker"/>
+            <xs:enumeration value="Disconnect switch"/>
+            <xs:enumeration value="Busway"/>
+            <xs:enumeration value="Other"/>
+            <xs:enumeration value="Unknown"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="ServiceEntranceEquipment" type="xs:boolean" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>True if the equipment is service entrance equipment, the first equipment after the utility service, such as the main switchboard.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DistributionVoltage" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Nominal line-to-line voltage of the circuits that the equipment distributes. For a transformer, the secondary voltage. The voltage that supplies the equipment, such as the primary voltage of a transformer, is given in Electrical Characteristics. (V)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="VoltageConfiguration" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Phase and wire configuration of the circuits that the equipment distributes. For a transformer, the configuration of the secondary.</xs:documentation>
+        </xs:annotation>
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="Three-phase four-wire wye"/>
+            <xs:enumeration value="Three-phase three-wire wye"/>
+            <xs:enumeration value="Three-phase three-wire delta"/>
+            <xs:enumeration value="Three-phase four-wire delta"/>
+            <xs:enumeration value="Single-phase three-wire"/>
+            <xs:enumeration value="Single-phase two-wire"/>
+            <xs:enumeration value="Other"/>
+            <xs:enumeration value="Unknown"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="BusRating" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Continuous current rating of the bus of the equipment. (A)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="MainDeviceType" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Type of main overcurrent device of the equipment. Main lugs only means that the equipment has no main device and is protected by the device that feeds it.</xs:documentation>
+        </xs:annotation>
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:enumeration value="Main circuit breaker"/>
+            <xs:enumeration value="Main fusible switch"/>
+            <xs:enumeration value="Main lugs only"/>
+            <xs:enumeration value="Other"/>
+            <xs:enumeration value="Unknown"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="MainDeviceRating" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Trip or fuse rating of the main overcurrent device. (A)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="ShortCircuitCurrentRating" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings. (kA)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="TransformerRating" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Nameplate rating of a transformer. (kVA)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="ConnectedLoad" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Total connected load of the circuits that the equipment serves, as given on its schedule. (kVA)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="DemandLoad" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule. (kVA)</xs:documentation>
+        </xs:annotation>
+        <xs:complexType>
+          <xs:simpleContent>
+            <xs:extension base="xs:decimal">
+              <xs:attribute ref="auc:Source"/>
+            </xs:extension>
+          </xs:simpleContent>
+        </xs:complexType>
+      </xs:element>
+      <xs:element name="ElectricalDistributionSystemCondition" type="auc:EquipmentCondition" minOccurs="0">
+        <xs:annotation>
+          <xs:documentation>Description of the electrical distribution equipment's condition.</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element ref="auc:ThirdPartyCertification" minOccurs="0"/>
+      <xs:element ref="auc:Quantity" minOccurs="0"/>
+      <xs:element ref="auc:YearInstalled" minOccurs="0"/>
+      <xs:element ref="auc:YearOfManufacture" minOccurs="0"/>
+      <xs:element ref="auc:PrimaryFuel" minOccurs="0"/>
+      <xs:element ref="auc:Manufacturer" minOccurs="0"/>
+      <xs:element ref="auc:ModelNumber" minOccurs="0"/>
+      <xs:element ref="auc:Location" minOccurs="0"/>
+      <xs:element ref="auc:LocationDescription" minOccurs="0"/>
+      <xs:element ref="auc:LinkedPremises" minOccurs="0"/>
+      <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
+      <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
+      <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
+      <xs:element ref="auc:OperatingWeight" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentLength" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentWidth" minOccurs="0"/>
+      <xs:element ref="auc:EquipmentHeight" minOccurs="0"/>
+      <xs:element ref="auc:ElectricalCharacteristics" minOccurs="0"/>
     </xs:sequence>
     <xs:attribute name="ID" type="xs:ID" use="required"/>
     <xs:attribute ref="auc:Status"/>
@@ -12140,6 +12582,7 @@
       <xs:element ref="auc:LinkedFiles" minOccurs="0"/>
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -12252,6 +12695,7 @@
       <xs:element ref="auc:UserDefinedFields" minOccurs="0"/>
       <xs:element ref="auc:Quantity" minOccurs="0"/>
       <xs:element ref="auc:EquipmentID" minOccurs="0"/>
+      <xs:element ref="auc:ClassificationCodes" minOccurs="0"/>
       <xs:element ref="auc:EquipmentIdentifiers" minOccurs="0"/>
       <xs:element ref="auc:DocumentReferences" minOccurs="0"/>
       <xs:element ref="auc:EquipmentNotes" minOccurs="0"/>
@@ -12984,6 +13428,26 @@
           <xs:attribute ref="auc:Source"/>
         </xs:extension>
       </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RefrigerationLoad">
+    <xs:annotation>
+      <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (MMBtu/hr)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SuctionGroupID">
+    <xs:annotation>
+      <xs:documentation>ID number of the suction group that serves the case, walk-in or compressor.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
     </xs:complexType>
   </xs:element>
   <xs:element name="PremisesName" type="xs:string">
@@ -13824,6 +14288,63 @@
         </xs:element>
       </xs:sequence>
     </xs:complexType>
+  </xs:element>
+  <xs:element name="ClassificationCodes">
+    <xs:annotation>
+      <xs:documentation>Building element classification codes assigned to this asset, such as a UniFormat, MasterFormat, or OmniClass code. An asset can carry several codes, including codes from different classification systems.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="ClassificationCode" maxOccurs="unbounded">
+          <xs:annotation>
+            <xs:documentation>A single code from one classification system.</xs:documentation>
+          </xs:annotation>
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element ref="auc:ClassificationSystem"/>
+              <xs:element ref="auc:ClassificationSystemCustomName" minOccurs="0"/>
+              <xs:element ref="auc:ClassificationSystemVersion" minOccurs="0"/>
+              <xs:element ref="auc:ClassificationCodeValue"/>
+              <xs:element ref="auc:ClassificationCodeName" minOccurs="0"/>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ClassificationSystem">
+    <xs:annotation>
+      <xs:documentation>Classification system that the code belongs to. UniFormat covers ASTM E1557 UNIFORMAT II, CSI/CSC UniFormat and lists that extend them to more levels. MasterFormat is CSI/CSC MasterFormat, and OmniClass is the OmniClass Construction Classification System. Use Classification System Version to identify the edition or list.</xs:documentation>
+    </xs:annotation>
+    <xs:simpleType>
+      <xs:restriction base="xs:string">
+        <xs:enumeration value="UniFormat"/>
+        <xs:enumeration value="MasterFormat"/>
+        <xs:enumeration value="OmniClass"/>
+        <xs:enumeration value="Custom"/>
+        <xs:enumeration value="Other"/>
+      </xs:restriction>
+    </xs:simpleType>
+  </xs:element>
+  <xs:element name="ClassificationSystemCustomName" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>If "Custom" or "Other" is used as the Classification System, this term can be used to specify the name of the classification system.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="ClassificationSystemVersion" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Name and edition of the published standard or code list that the code comes from, with its year or version number. Code meanings can differ between editions of the same system.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="ClassificationCodeValue" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>The code as it appears in the classification system, without its name.</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+  <xs:element name="ClassificationCodeName" type="xs:string">
+    <xs:annotation>
+      <xs:documentation>Name of the code as it appears in the classification system.</xs:documentation>
+    </xs:annotation>
   </xs:element>
   <xs:element name="EquipmentIdentifiers">
     <xs:annotation>
@@ -18393,6 +18914,7 @@
         <xs:element ref="auc:DisconnectType" minOccurs="0"/>
         <xs:element ref="auc:BackupPowerConnected" minOccurs="0"/>
         <xs:element ref="auc:PanelCircuitReference" minOccurs="0"/>
+        <xs:element ref="auc:ElectricalDistributionSystemID" minOccurs="0" maxOccurs="unbounded"/>
       </xs:sequence>
     </xs:complexType>
   </xs:element>
@@ -18577,6 +19099,14 @@
     <xs:annotation>
       <xs:documentation>Panel and circuit numbers that supply the asset, as written on the drawings, for example "RP-1 1,3,5".</xs:documentation>
     </xs:annotation>
+  </xs:element>
+  <xs:element name="ElectricalDistributionSystemID">
+    <xs:annotation>
+      <xs:documentation>ID number of the electrical distribution equipment, such as a panelboard or switchboard, that supplies the asset. For distribution equipment, the equipment that feeds it. Use one element for each source.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
+    </xs:complexType>
   </xs:element>
   <xs:element name="MeasureSavingsAnalysis">
     <xs:annotation>
