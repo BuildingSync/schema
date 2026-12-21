@@ -155,13 +155,13 @@ Add the following global element after `auc:CapacityUnits`. The numeric elements
                       <xs:sequence>
                         <xs:element name="AirStreamType" minOccurs="0">
                           <xs:annotation>
-                            <xs:documentation>Air stream that the conditions apply to. For a coil, the air passing through it is the supply air.</xs:documentation>
+                            <xs:documentation>Air stream that the conditions apply to, named as in Fan Application. For a coil, the air passing through it is the supply air.</xs:documentation>
                           </xs:annotation>
                           <xs:simpleType>
                             <xs:restriction base="xs:string">
-                              <xs:enumeration value="Supply air"/>
-                              <xs:enumeration value="Exhaust air"/>
-                              <xs:enumeration value="Condenser air"/>
+                              <xs:enumeration value="Supply"/>
+                              <xs:enumeration value="Return"/>
+                              <xs:enumeration value="Exhaust"/>
                               <xs:enumeration value="Other"/>
                               <xs:enumeration value="Unknown"/>
                             </xs:restriction>
@@ -259,14 +259,12 @@ Add the following global element after `auc:CapacityUnits`. The numeric elements
                       <xs:sequence>
                         <xs:element name="FluidStreamSide" minOccurs="0">
                           <xs:annotation>
-                            <xs:documentation>Side of the asset that the fluid stream passes through, for assets with more than one, such as the evaporator and condenser of a chiller, or the primary and secondary sides of a heat exchanger.</xs:documentation>
+                            <xs:documentation>Side of the asset that the fluid stream passes through, for assets with more than one, such as the evaporator and condenser of a chiller, or the source and load sides of a heat exchanger.</xs:documentation>
                           </xs:annotation>
                           <xs:simpleType>
                             <xs:restriction base="xs:string">
                               <xs:enumeration value="Evaporator"/>
                               <xs:enumeration value="Condenser"/>
-                              <xs:enumeration value="Primary"/>
-                              <xs:enumeration value="Secondary"/>
                               <xs:enumeration value="Source"/>
                               <xs:enumeration value="Load"/>
                               <xs:enumeration value="Other"/>
@@ -274,15 +272,16 @@ Add the following global element after `auc:CapacityUnits`. The numeric elements
                             </xs:restriction>
                           </xs:simpleType>
                         </xs:element>
-                        <xs:element name="HeatTransferFluid" minOccurs="0">
+                        <xs:element name="HeatTransferMedium" minOccurs="0">
                           <xs:annotation>
-                            <xs:documentation>Fluid in the stream.</xs:documentation>
+                            <xs:documentation>Medium in the fluid stream. Glycol is a glycol solution whose type the schedule does not give.</xs:documentation>
                           </xs:annotation>
                           <xs:simpleType>
                             <xs:restriction base="xs:string">
                               <xs:enumeration value="Water"/>
                               <xs:enumeration value="Propylene glycol"/>
                               <xs:enumeration value="Ethylene glycol"/>
+                              <xs:enumeration value="Glycol"/>
                               <xs:enumeration value="Steam"/>
                               <xs:enumeration value="Refrigerant"/>
                               <xs:enumeration value="Other"/>
@@ -420,7 +419,7 @@ The pull request adds an example file with the new elements on all ten asset typ
       <auc:DesignFluidStreams>
         <auc:DesignFluidStream>
           <auc:FluidStreamSide>Evaporator</auc:FluidStreamSide>
-          <auc:HeatTransferFluid>Water</auc:HeatTransferFluid>
+          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
           <auc:FluidFlowRate auc:Source="Drawings">400</auc:FluidFlowRate>
           <auc:EnteringFluidTemperature auc:Source="Drawings">56</auc:EnteringFluidTemperature>
           <auc:LeavingFluidTemperature auc:Source="Drawings">44</auc:LeavingFluidTemperature>
@@ -428,7 +427,7 @@ The pull request adds an example file with the new elements on all ten asset typ
         </auc:DesignFluidStream>
         <auc:DesignFluidStream>
           <auc:FluidStreamSide>Condenser</auc:FluidStreamSide>
-          <auc:HeatTransferFluid>Water</auc:HeatTransferFluid>
+          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
           <auc:FluidFlowRate auc:Source="Drawings">600</auc:FluidFlowRate>
           <auc:EnteringFluidTemperature auc:Source="Drawings">85</auc:EnteringFluidTemperature>
           <auc:LeavingFluidTemperature auc:Source="Drawings">95</auc:LeavingFluidTemperature>
