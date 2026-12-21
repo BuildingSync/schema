@@ -13523,7 +13523,7 @@
     </xs:annotation>
     <xs:complexType>
       <xs:sequence>
-        <xs:element name="Classification" maxOccurs="unbounded">
+        <xs:element name="ClassificationCode" maxOccurs="unbounded">
           <xs:annotation>
             <xs:documentation>A single code from one classification system.</xs:documentation>
           </xs:annotation>
@@ -13532,7 +13532,7 @@
               <xs:element ref="auc:ClassificationSystem"/>
               <xs:element ref="auc:ClassificationSystemCustomName" minOccurs="0"/>
               <xs:element ref="auc:ClassificationSystemVersion" minOccurs="0"/>
-              <xs:element ref="auc:ClassificationCode"/>
+              <xs:element ref="auc:ClassificationCodeValue"/>
               <xs:element ref="auc:ClassificationCodeName" minOccurs="0"/>
             </xs:sequence>
           </xs:complexType>
@@ -13561,17 +13561,17 @@
   </xs:element>
   <xs:element name="ClassificationSystemVersion" type="xs:string">
     <xs:annotation>
-      <xs:documentation>Edition or version of the classification system, for example "ASTM E1557-09 UNIFORMAT II" or "UniFormat 2010". Code meanings can differ between editions of the same system.</xs:documentation>
+      <xs:documentation>Name and edition of the published standard or code list that the code comes from, with its year or version number. Code meanings can differ between editions of the same system.</xs:documentation>
     </xs:annotation>
   </xs:element>
-  <xs:element name="ClassificationCode" type="xs:string">
+  <xs:element name="ClassificationCodeValue" type="xs:string">
     <xs:annotation>
-      <xs:documentation>Code value within the classification system, for example "D3050".</xs:documentation>
+      <xs:documentation>The code as it appears in the classification system, without its name.</xs:documentation>
     </xs:annotation>
   </xs:element>
   <xs:element name="ClassificationCodeName" type="xs:string">
     <xs:annotation>
-      <xs:documentation>Human-readable name of the classification code, for example "Terminal and Package Units".</xs:documentation>
+      <xs:documentation>Name of the code as it appears in the classification system.</xs:documentation>
     </xs:annotation>
   </xs:element>
   <xs:element name="EquipmentIdentifiers">

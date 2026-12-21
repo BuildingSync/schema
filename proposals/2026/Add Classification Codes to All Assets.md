@@ -2,13 +2,13 @@
 
 ## Overview
 
-This proposal adds an optional `auc:ClassificationCodes` element to all 35 asset `xs:complexType`s, directly after `auc:EquipmentID`. It records the building element classification codes assigned to an asset, such as the ASTM E1557 UNIFORMAT II code D3050 for a packaged rooftop unit. An asset can carry several codes, from one system or from several. Each `auc:Classification` entry holds:
+This proposal adds an optional `auc:ClassificationCodes` element to all 35 asset `xs:complexType`s, directly after `auc:EquipmentID`. It records the building element classification codes assigned to an asset, such as the ASTM E1557 UNIFORMAT II code D3050 for a packaged rooftop unit. An asset can carry several codes, from one system or from several. Each `auc:ClassificationCode` entry holds:
 
 - `auc:ClassificationSystem`: UniFormat, MasterFormat, OmniClass, Custom or Other;
 - `auc:ClassificationSystemCustomName`: the name of a Custom or Other system;
 - `auc:ClassificationSystemVersion`: the edition or list the code comes from, because editions number the same element differently;
-- `auc:ClassificationCode`: the code, for example D3050;
-- `auc:ClassificationCodeName`: the name of the code, for example Terminal and Package Units.
+- `auc:ClassificationCodeValue`: the code itself;
+- `auc:ClassificationCodeName`: the name of the code in that system.
 
 The design follows `auc:PremisesIdentifiers`, which pairs a label from a list with a custom name and a value.
 
@@ -26,7 +26,7 @@ The 2025 proposal [Add Optional Elements to All Assets](https://github.com/Build
 
 ## Implementation
 
-Add the following global elements. Inside an `auc:Classification` entry, `auc:ClassificationSystem` and `auc:ClassificationCode` are required. Existing documents are not affected, because the `auc:ClassificationCodes` container is optional.
+Add the following global elements. Inside an `auc:ClassificationCode` entry, `auc:ClassificationSystem` and `auc:ClassificationCodeValue` are required. Existing documents are not affected, because the `auc:ClassificationCodes` container is optional.
 
 ```xml
 <xs:element name="ClassificationCodes">
@@ -35,7 +35,7 @@ Add the following global elements. Inside an `auc:Classification` entry, `auc:Cl
   </xs:annotation>
   <xs:complexType>
     <xs:sequence>
-      <xs:element name="Classification" maxOccurs="unbounded">
+      <xs:element name="ClassificationCode" maxOccurs="unbounded">
         <xs:annotation>
           <xs:documentation>A single code from one classification system.</xs:documentation>
         </xs:annotation>
@@ -44,7 +44,7 @@ Add the following global elements. Inside an `auc:Classification` entry, `auc:Cl
             <xs:element ref="auc:ClassificationSystem"/>
             <xs:element ref="auc:ClassificationSystemCustomName" minOccurs="0"/>
             <xs:element ref="auc:ClassificationSystemVersion" minOccurs="0"/>
-            <xs:element ref="auc:ClassificationCode"/>
+            <xs:element ref="auc:ClassificationCodeValue"/>
             <xs:element ref="auc:ClassificationCodeName" minOccurs="0"/>
           </xs:sequence>
         </xs:complexType>
@@ -73,17 +73,17 @@ Add the following global elements. Inside an `auc:Classification` entry, `auc:Cl
 </xs:element>
 <xs:element name="ClassificationSystemVersion" type="xs:string">
   <xs:annotation>
-    <xs:documentation>Edition or version of the classification system, for example "ASTM E1557-09 UNIFORMAT II" or "UniFormat 2010". Code meanings can differ between editions of the same system.</xs:documentation>
+    <xs:documentation>Name and edition of the published standard or code list that the code comes from, with its year or version number. Code meanings can differ between editions of the same system.</xs:documentation>
   </xs:annotation>
 </xs:element>
-<xs:element name="ClassificationCode" type="xs:string">
+<xs:element name="ClassificationCodeValue" type="xs:string">
   <xs:annotation>
-    <xs:documentation>Code value within the classification system, for example "D3050".</xs:documentation>
+    <xs:documentation>The code as it appears in the classification system, without its name.</xs:documentation>
   </xs:annotation>
 </xs:element>
 <xs:element name="ClassificationCodeName" type="xs:string">
   <xs:annotation>
-    <xs:documentation>Human-readable name of the classification code, for example "Terminal and Package Units".</xs:documentation>
+    <xs:documentation>Name of the code as it appears in the classification system.</xs:documentation>
   </xs:annotation>
 </xs:element>
 ```
@@ -136,24 +136,24 @@ The pull request adds an example file with the new elements, including the fragm
 <auc:HVACSystem ID="HVACSystem-RTU-1">
   <auc:EquipmentID>RTU-1</auc:EquipmentID>
   <auc:ClassificationCodes>
-    <auc:Classification>
+    <auc:ClassificationCode>
       <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
       <auc:ClassificationSystemVersion>ASTM E1557-09 UNIFORMAT II</auc:ClassificationSystemVersion>
-      <auc:ClassificationCode>D3050</auc:ClassificationCode>
+      <auc:ClassificationCodeValue>D3050</auc:ClassificationCodeValue>
       <auc:ClassificationCodeName>Terminal and Package Units</auc:ClassificationCodeName>
-    </auc:Classification>
-    <auc:Classification>
+    </auc:ClassificationCode>
+    <auc:ClassificationCode>
       <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
       <auc:ClassificationSystemVersion>NAVFAC Design-Build RFP Uniformat Structure, level 4</auc:ClassificationSystemVersion>
-      <auc:ClassificationCode>D305006</auc:ClassificationCode>
+      <auc:ClassificationCodeValue>D305006</auc:ClassificationCodeValue>
       <auc:ClassificationCodeName>Package Units</auc:ClassificationCodeName>
-    </auc:Classification>
-    <auc:Classification>
+    </auc:ClassificationCode>
+    <auc:ClassificationCode>
       <auc:ClassificationSystem>Custom</auc:ClassificationSystem>
       <auc:ClassificationSystemCustomName>Owner equipment class</auc:ClassificationSystemCustomName>
-      <auc:ClassificationCode>HVAC-RTU</auc:ClassificationCode>
+      <auc:ClassificationCodeValue>HVAC-RTU</auc:ClassificationCodeValue>
       <auc:ClassificationCodeName>Packaged rooftop unit</auc:ClassificationCodeName>
-    </auc:Classification>
+    </auc:ClassificationCode>
   </auc:ClassificationCodes>
 </auc:HVACSystem>
 ```
