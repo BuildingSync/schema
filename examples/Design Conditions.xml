@@ -1,0 +1,305 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<auc:BuildingSync xmlns:auc="http://buildingsync.net/schemas/bedes-auc/2019" version="2.7.0">
+  <auc:Facilities>
+    <auc:Facility ID="Facility-1">
+      <auc:Sites>
+        <auc:Site ID="Site-1">
+          <auc:Buildings>
+            <auc:Building ID="Building-1">
+              <auc:PremisesName>Example school, design conditions</auc:PremisesName>
+            </auc:Building>
+          </auc:Buildings>
+        </auc:Site>
+      </auc:Sites>
+      <auc:Systems>
+        <auc:HVACSystems>
+          <auc:HVACSystem ID="HVACSystem-Plant">
+            <auc:Plants>
+              <auc:HeatingPlants>
+                <auc:HeatingPlant ID="HeatingPlant-B-1">
+                  <auc:Boiler>
+                    <auc:BoilerType>Hot water</auc:BoilerType>
+                    <auc:CondensingOperation>Condensing</auc:CondensingOperation>
+                  </auc:Boiler>
+                  <auc:EquipmentID>B-1</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Heating</auc:DesignConditionMode>
+                      <auc:DesignTotalCapacity auc:Source="Drawings">1900</auc:DesignTotalCapacity>
+                      <auc:CapacityUnits>kBtu/hr</auc:CapacityUnits>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">95</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">130</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">170</auc:LeavingFluidTemperature>
+                          <auc:FluidPressureDrop auc:Source="Drawings">8.5</auc:FluidPressureDrop>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:HeatingPlant>
+              </auc:HeatingPlants>
+              <auc:CoolingPlants>
+                <auc:CoolingPlant ID="CoolingPlant-CH-1">
+                  <auc:Chiller>
+                    <auc:ChillerType>Vapor compression</auc:ChillerType>
+                    <auc:ChillerCompressorType>Screw</auc:ChillerCompressorType>
+                    <auc:CondenserPlantIDs>
+                      <auc:CondenserPlantID IDref="CondenserPlant-CT-1"/>
+                    </auc:CondenserPlantIDs>
+                  </auc:Chiller>
+                  <auc:EquipmentID>CH-1</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                      <auc:DesignTotalCapacity auc:Source="Drawings">200</auc:DesignTotalCapacity>
+                      <auc:CapacityUnits>Cooling ton</auc:CapacityUnits>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:FluidStreamSide>Evaporator</auc:FluidStreamSide>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">400</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">56</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">44</auc:LeavingFluidTemperature>
+                          <auc:FluidPressureDrop auc:Source="Drawings">15.2</auc:FluidPressureDrop>
+                        </auc:DesignFluidStream>
+                        <auc:DesignFluidStream>
+                          <auc:FluidStreamSide>Condenser</auc:FluidStreamSide>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">600</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">85</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">95</auc:LeavingFluidTemperature>
+                          <auc:FluidPressureDrop auc:Source="Drawings">18.4</auc:FluidPressureDrop>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:CoolingPlant>
+              </auc:CoolingPlants>
+              <auc:CondenserPlants>
+                <auc:CondenserPlant ID="CondenserPlant-CT-1">
+                  <auc:WaterCooled>
+                    <auc:WaterCooledCondenserType>Cooling tower</auc:WaterCooledCondenserType>
+                  </auc:WaterCooled>
+                  <auc:EquipmentID>CT-1</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                      <auc:DesignOutdoorWetBulbTemperature auc:Source="Drawings">78</auc:DesignOutdoorWetBulbTemperature>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">600</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">95</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">85</auc:LeavingFluidTemperature>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:CondenserPlant>
+              </auc:CondenserPlants>
+            </auc:Plants>
+          </auc:HVACSystem>
+          <auc:HVACSystem ID="HVACSystem-AHU-1">
+            <auc:HeatingAndCoolingSystems>
+              <auc:HeatingSources>
+                <auc:HeatingSource ID="HeatingSource-AHU-1-HC">
+                  <auc:HeatingSourceType>
+                    <auc:SourceHeatingPlantID IDref="HeatingPlant-B-1"/>
+                  </auc:HeatingSourceType>
+                  <auc:EquipmentID>AHU-1 heating coil</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Heating</auc:DesignConditionMode>
+                      <auc:DesignTotalCapacity auc:Source="Drawings">562</auc:DesignTotalCapacity>
+                      <auc:CapacityUnits>kBtu/hr</auc:CapacityUnits>
+                      <auc:DesignAirStreams>
+                        <auc:DesignAirStream>
+                          <auc:AirStreamType>Supply</auc:AirStreamType>
+                          <auc:EnteringAirDryBulbTemperature auc:Source="Drawings">50</auc:EnteringAirDryBulbTemperature>
+                          <auc:LeavingAirDryBulbTemperature auc:Source="Drawings">90</auc:LeavingAirDryBulbTemperature>
+                          <auc:DesignAirFlowRate auc:Source="Drawings">13000</auc:DesignAirFlowRate>
+                        </auc:DesignAirStream>
+                      </auc:DesignAirStreams>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">28</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">170</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">130</auc:LeavingFluidTemperature>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:HeatingSource>
+              </auc:HeatingSources>
+              <auc:CoolingSources>
+                <auc:CoolingSource ID="CoolingSource-AHU-1-CC">
+                  <auc:CoolingSourceType>
+                    <auc:CoolingPlantID IDref="CoolingPlant-CH-1"/>
+                  </auc:CoolingSourceType>
+                  <auc:EquipmentID>AHU-1 cooling coil</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                      <auc:DesignTotalCapacity auc:Source="Drawings">468</auc:DesignTotalCapacity>
+                      <auc:DesignSensibleCapacity auc:Source="Drawings">352</auc:DesignSensibleCapacity>
+                      <auc:CapacityUnits>kBtu/hr</auc:CapacityUnits>
+                      <auc:DesignAirStreams>
+                        <auc:DesignAirStream>
+                          <auc:AirStreamType>Supply</auc:AirStreamType>
+                          <auc:EnteringAirDryBulbTemperature auc:Source="Drawings">80</auc:EnteringAirDryBulbTemperature>
+                          <auc:EnteringAirWetBulbTemperature auc:Source="Drawings">67</auc:EnteringAirWetBulbTemperature>
+                          <auc:LeavingAirDryBulbTemperature auc:Source="Drawings">55</auc:LeavingAirDryBulbTemperature>
+                          <auc:LeavingAirWetBulbTemperature auc:Source="Drawings">54.5</auc:LeavingAirWetBulbTemperature>
+                          <auc:DesignAirFlowRate auc:Source="Drawings">13000</auc:DesignAirFlowRate>
+                          <auc:AirPressureDrop auc:Source="Drawings">155</auc:AirPressureDrop>
+                        </auc:DesignAirStream>
+                      </auc:DesignAirStreams>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                          <auc:FluidFlowRate auc:Source="Drawings">78</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">44</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">56</auc:LeavingFluidTemperature>
+                          <auc:FluidPressureDrop auc:Source="Drawings">11.6</auc:FluidPressureDrop>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:CoolingSource>
+              </auc:CoolingSources>
+              <auc:Deliveries>
+                <auc:Delivery ID="Delivery-FCU-1">
+                  <auc:EquipmentID>FCU-1</auc:EquipmentID>
+                  <auc:DesignConditions>
+                    <auc:DesignCondition>
+                      <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                      <auc:DesignTotalCapacity auc:Source="Drawings">24</auc:DesignTotalCapacity>
+                      <auc:DesignSensibleCapacity auc:Source="Drawings">18.5</auc:DesignSensibleCapacity>
+                      <auc:CapacityUnits>kBtu/hr</auc:CapacityUnits>
+                      <auc:DesignAirStreams>
+                        <auc:DesignAirStream>
+                          <auc:EnteringAirDryBulbTemperature auc:Source="Drawings">78</auc:EnteringAirDryBulbTemperature>
+                          <auc:EnteringAirWetBulbTemperature auc:Source="Drawings">65</auc:EnteringAirWetBulbTemperature>
+                          <auc:LeavingAirDryBulbTemperature auc:Source="Drawings">57</auc:LeavingAirDryBulbTemperature>
+                          <auc:DesignAirFlowRate auc:Source="Drawings">800</auc:DesignAirFlowRate>
+                        </auc:DesignAirStream>
+                      </auc:DesignAirStreams>
+                      <auc:DesignFluidStreams>
+                        <auc:DesignFluidStream>
+                          <auc:HeatTransferMedium>Propylene glycol</auc:HeatTransferMedium>
+                          <auc:GlycolConcentration auc:Source="Drawings">30</auc:GlycolConcentration>
+                          <auc:FluidFlowRate auc:Source="Drawings">5</auc:FluidFlowRate>
+                          <auc:EnteringFluidTemperature auc:Source="Drawings">44</auc:EnteringFluidTemperature>
+                          <auc:LeavingFluidTemperature auc:Source="Drawings">54</auc:LeavingFluidTemperature>
+                          <auc:FluidPressureDrop auc:Source="Drawings">6.2</auc:FluidPressureDrop>
+                        </auc:DesignFluidStream>
+                      </auc:DesignFluidStreams>
+                    </auc:DesignCondition>
+                  </auc:DesignConditions>
+                </auc:Delivery>
+              </auc:Deliveries>
+            </auc:HeatingAndCoolingSystems>
+          </auc:HVACSystem>
+        </auc:HVACSystems>
+        <auc:DomesticHotWaterSystems>
+          <auc:DomesticHotWaterSystem ID="DomesticHotWaterSystem-WH-1">
+            <auc:EquipmentID>WH-1</auc:EquipmentID>
+            <auc:DesignConditions>
+              <auc:DesignCondition>
+                <auc:DesignConditionMode>Heating</auc:DesignConditionMode>
+                <auc:DesignTotalCapacity auc:Source="Drawings">189</auc:DesignTotalCapacity>
+                <auc:CapacityUnits>kBtu/hr</auc:CapacityUnits>
+                <auc:DesignFluidStreams>
+                  <auc:DesignFluidStream>
+                    <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                    <auc:FluidFlowRate auc:Source="Drawings">3.8</auc:FluidFlowRate>
+                    <auc:EnteringFluidTemperature auc:Source="Drawings">40</auc:EnteringFluidTemperature>
+                    <auc:LeavingFluidTemperature auc:Source="Drawings">140</auc:LeavingFluidTemperature>
+                  </auc:DesignFluidStream>
+                </auc:DesignFluidStreams>
+              </auc:DesignCondition>
+            </auc:DesignConditions>
+          </auc:DomesticHotWaterSystem>
+        </auc:DomesticHotWaterSystems>
+        <auc:RefrigerationSystems>
+          <auc:RefrigerationSystem ID="RefrigerationSystem-CU-1">
+            <auc:RefrigerationSystemCategory>
+              <auc:CentralRefrigerationSystem>
+                <auc:Refrigerant>R448a</auc:Refrigerant>
+              </auc:CentralRefrigerationSystem>
+            </auc:RefrigerationSystemCategory>
+            <auc:EquipmentID>CU-1</auc:EquipmentID>
+            <auc:DesignConditions>
+              <auc:DesignCondition>
+                <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                <auc:DesignTotalCapacity auc:Source="Drawings">9000</auc:DesignTotalCapacity>
+                <auc:CapacityUnits>Btu/hr</auc:CapacityUnits>
+                <auc:DesignOutdoorDryBulbTemperature auc:Source="Drawings">95</auc:DesignOutdoorDryBulbTemperature>
+              </auc:DesignCondition>
+            </auc:DesignConditions>
+          </auc:RefrigerationSystem>
+          <auc:RefrigerationSystem ID="RefrigerationSystem-A02">
+            <auc:RefrigerationSystemCategory>
+              <auc:RefrigerationUnit>
+                <auc:RefrigerationUnitType>Refrigerator</auc:RefrigerationUnitType>
+              </auc:RefrigerationUnit>
+            </auc:RefrigerationSystemCategory>
+            <auc:EquipmentID>A02</auc:EquipmentID>
+            <auc:DesignConditions>
+              <auc:DesignCondition>
+                <auc:DesignConditionMode>Cooling</auc:DesignConditionMode>
+                <auc:DesignIndoorDryBulbTemperature auc:Source="Drawings">75</auc:DesignIndoorDryBulbTemperature>
+                <auc:DesignIndoorRelativeHumidity auc:Source="Drawings">55</auc:DesignIndoorRelativeHumidity>
+              </auc:DesignCondition>
+            </auc:DesignConditions>
+          </auc:RefrigerationSystem>
+        </auc:RefrigerationSystems>
+        <auc:PumpSystems>
+          <auc:PumpSystem ID="PumpSystem-P-1">
+            <auc:PumpDesignHead auc:Source="Drawings">72</auc:PumpDesignHead>
+            <auc:PumpApplication>Chilled Water</auc:PumpApplication>
+            <auc:EquipmentID>P-1</auc:EquipmentID>
+            <auc:DesignConditions>
+              <auc:DesignCondition>
+                <auc:DesignFluidStreams>
+                  <auc:DesignFluidStream>
+                    <auc:HeatTransferMedium>Water</auc:HeatTransferMedium>
+                    <auc:FluidFlowRate auc:Source="Drawings">400</auc:FluidFlowRate>
+                  </auc:DesignFluidStream>
+                </auc:DesignFluidStreams>
+              </auc:DesignCondition>
+            </auc:DesignConditions>
+          </auc:PumpSystem>
+        </auc:PumpSystems>
+        <auc:HeatRecoverySystems>
+          <auc:HeatRecoverySystem ID="HeatRecoverySystem-ERV-1">
+            <auc:EquipmentID>ERV-1</auc:EquipmentID>
+            <auc:DesignConditions>
+              <auc:DesignCondition>
+                <auc:DesignConditionMode>Heat recovery</auc:DesignConditionMode>
+                <auc:DesignOutdoorDryBulbTemperature auc:Source="Drawings">-2</auc:DesignOutdoorDryBulbTemperature>
+                <auc:DesignAirStreams>
+                  <auc:DesignAirStream>
+                    <auc:AirStreamType>Supply</auc:AirStreamType>
+                    <auc:EnteringAirDryBulbTemperature auc:Source="Drawings">-2</auc:EnteringAirDryBulbTemperature>
+                    <auc:LeavingAirDryBulbTemperature auc:Source="Drawings">48</auc:LeavingAirDryBulbTemperature>
+                    <auc:DesignAirFlowRate auc:Source="Drawings">4000</auc:DesignAirFlowRate>
+                  </auc:DesignAirStream>
+                  <auc:DesignAirStream>
+                    <auc:AirStreamType>Exhaust</auc:AirStreamType>
+                    <auc:EnteringAirDryBulbTemperature auc:Source="Drawings">70</auc:EnteringAirDryBulbTemperature>
+                    <auc:LeavingAirDryBulbTemperature auc:Source="Drawings">21</auc:LeavingAirDryBulbTemperature>
+                    <auc:DesignAirFlowRate auc:Source="Drawings">3800</auc:DesignAirFlowRate>
+                  </auc:DesignAirStream>
+                </auc:DesignAirStreams>
+              </auc:DesignCondition>
+            </auc:DesignConditions>
+          </auc:HeatRecoverySystem>
+        </auc:HeatRecoverySystems>
+      </auc:Systems>
+    </auc:Facility>
+  </auc:Facilities>
+</auc:BuildingSync>
