@@ -290,7 +290,7 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
               </xs:annotation>
             </xs:element>
             <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
-            <xs:element name="UnitCoolerAirflowRate" minOccurs="0">
+            <xs:element name="UnitCoolerAirFlowRate" minOccurs="0">
               <xs:annotation>
                 <xs:documentation>Airflow of each unit cooler. (cfm)</xs:documentation>
               </xs:annotation>
