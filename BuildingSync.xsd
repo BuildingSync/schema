@@ -8628,7 +8628,7 @@
                   <xs:element ref="auc:ReceiverCapacity" minOccurs="0"/>
                   <xs:element name="SuctionVaporTemperature" minOccurs="0">
                     <xs:annotation>
-                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. (°F)</xs:documentation>
+                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. The design saturated suction temperature of each suction group is in Saturated Suction Temperature. (°F)</xs:documentation>
                     </xs:annotation>
                     <xs:complexType>
                       <xs:simpleContent>
@@ -8672,7 +8672,10 @@
                       </xs:simpleContent>
                     </xs:complexType>
                   </xs:element>
-                  <xs:element name="RefrigerationCompressor" minOccurs="0">
+                  <xs:element name="RefrigerationCompressor" minOccurs="0" maxOccurs="unbounded">
+                    <xs:annotation>
+                      <xs:documentation>A compressor of the system, or a set of identical compressors. Repeat for each compressor or set.</xs:documentation>
+                    </xs:annotation>
                     <xs:complexType>
                       <xs:sequence>
                         <xs:element name="RefrigerationCompressorType" minOccurs="0">
@@ -8721,11 +8724,59 @@
                             <xs:documentation>True if a crankcase heater is used to prevent condensation when the unit is off.</xs:documentation>
                           </xs:annotation>
                         </xs:element>
+                        <xs:element ref="auc:Quantity" minOccurs="0"/>
+                        <xs:element ref="auc:Manufacturer" minOccurs="0"/>
+                        <xs:element ref="auc:ModelNumber" minOccurs="0"/>
+                        <xs:element ref="auc:Capacity" minOccurs="0">
+                          <xs:annotation>
+                            <xs:documentation>Capacity of each compressor at its design conditions, such as the saturated suction temperature of its suction group.</xs:documentation>
+                          </xs:annotation>
+                        </xs:element>
+                        <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
+                        <xs:element ref="auc:SuctionGroupID" minOccurs="0"/>
                       </xs:sequence>
                       <xs:attribute name="ID" type="xs:ID" use="required"/>
                     </xs:complexType>
                   </xs:element>
                   <xs:element ref="auc:CondenserPlantIDs" minOccurs="0"/>
+                  <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                  <xs:element name="SuctionGroups" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Suction groups of the system. A suction group is a set of compressors that run at one suction temperature and serve the cases and walk-ins connected to it.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="SuctionGroup" maxOccurs="unbounded">
+                          <xs:annotation>
+                            <xs:documentation>One suction group of the system. Compressors, cases and walk-ins link to it with Suction Group ID.</xs:documentation>
+                          </xs:annotation>
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element name="SuctionGroupName" type="xs:string" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Name or tag of the suction group, as written on the drawings.</xs:documentation>
+                                </xs:annotation>
+                              </xs:element>
+                              <xs:element name="SaturatedSuctionTemperature" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Design saturated suction temperature of the suction group: the saturation temperature of the refrigerant at the suction pressure. Suction Vapor Temperature, on the system, is the temperature of the vapor returning to the compressors. (°F)</xs:documentation>
+                                </xs:annotation>
+                                <xs:complexType>
+                                  <xs:simpleContent>
+                                    <xs:extension base="xs:decimal">
+                                      <xs:attribute ref="auc:Source"/>
+                                    </xs:extension>
+                                  </xs:simpleContent>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                            </xs:sequence>
+                            <xs:attribute name="ID" type="xs:ID" use="required"/>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
                 </xs:sequence>
               </xs:complexType>
             </xs:element>
@@ -8871,6 +8922,179 @@
                           <xs:attribute ref="auc:Source"/>
                         </xs:extension>
                       </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="CentralRefrigerationSystemID" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>ID number of the refrigeration system, such as a compressor rack or a remote condensing unit, that serves the case or walk-in. It points to a Refrigeration System whose category is Central Refrigeration System.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element ref="auc:SuctionGroupID" minOccurs="0"/>
+                  <xs:element name="RefrigerationCircuit" type="xs:string" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Circuit of the refrigeration system that serves the case or walk-in, as written on the drawings.</xs:documentation>
+                    </xs:annotation>
+                  </xs:element>
+                  <xs:element name="RefrigeratedCaseFamily" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used to name its equipment classes in 10 CFR 431.66. The family includes whether the case has doors and how it is oriented, so Refrigerated Case Doors and Case Door Orientation, when given, should agree with it. Walk-ins are described by Door Configuration instead.</xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:enumeration value="Vertical open"/>
+                        <xs:enumeration value="Semivertical open"/>
+                        <xs:enumeration value="Horizontal open"/>
+                        <xs:enumeration value="Vertical closed transparent"/>
+                        <xs:enumeration value="Vertical closed solid"/>
+                        <xs:enumeration value="Horizontal closed transparent"/>
+                        <xs:enumeration value="Horizontal closed solid"/>
+                        <xs:enumeration value="Service over counter"/>
+                        <xs:enumeration value="Pull-down"/>
+                        <xs:enumeration value="Other"/>
+                        <xs:enumeration value="Unknown"/>
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="NumberOfCaseDoors" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Number of doors on the case or walk-in, such as glass reach-in doors.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:integer">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="CaseTemperature" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Design air temperature that the case or walk-in maintains, as listed on its schedule, such as the discharge air temperature of a case or the box temperature of a walk-in. (°F)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="EvaporatorTemperature" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Design saturated evaporating temperature of the case or walk-in. (°F)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element ref="auc:RefrigerationLoad" minOccurs="0"/>
+                  <xs:element name="ExpansionValveType" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Type of expansion device that feeds refrigerant to the evaporator.</xs:documentation>
+                    </xs:annotation>
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:enumeration value="Thermostatic"/>
+                        <xs:enumeration value="Electronic"/>
+                        <xs:enumeration value="Capillary tube"/>
+                        <xs:enumeration value="Fixed orifice"/>
+                        <xs:enumeration value="Other"/>
+                        <xs:enumeration value="Unknown"/>
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="DefrostingCyclesPerDay" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Number of scheduled defrost cycles per day.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:integer">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="DefrostingDuration" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Duration of each scheduled defrost cycle, or its fail-safe time if only that is given. (min)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="DefrostingHeaterPower" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Total real power of the electric defrost heaters of the case or walk-in. (W)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="EvaporatorFanPower" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Total real power of the evaporator fans of the case or walk-in. (W)</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:simpleContent>
+                        <xs:extension base="xs:decimal">
+                          <xs:attribute ref="auc:Source"/>
+                        </xs:extension>
+                      </xs:simpleContent>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element name="UnitCoolers" minOccurs="0">
+                    <xs:annotation>
+                      <xs:documentation>Unit coolers (evaporators) of a walk-in or other refrigerated room.</xs:documentation>
+                    </xs:annotation>
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element name="UnitCooler" maxOccurs="unbounded">
+                          <xs:annotation>
+                            <xs:documentation>A unit cooler, or a set of identical unit coolers.</xs:documentation>
+                          </xs:annotation>
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element ref="auc:Quantity" minOccurs="0"/>
+                              <xs:element ref="auc:Manufacturer" minOccurs="0"/>
+                              <xs:element ref="auc:ModelNumber" minOccurs="0"/>
+                              <xs:element ref="auc:Capacity" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Capacity of each unit cooler at its design conditions.</xs:documentation>
+                                </xs:annotation>
+                              </xs:element>
+                              <xs:element ref="auc:CapacityUnits" minOccurs="0"/>
+                              <xs:element name="UnitCoolerAirFlowRate" minOccurs="0">
+                                <xs:annotation>
+                                  <xs:documentation>Airflow of each unit cooler. (cfm)</xs:documentation>
+                                </xs:annotation>
+                                <xs:complexType>
+                                  <xs:simpleContent>
+                                    <xs:extension base="xs:decimal">
+                                      <xs:attribute ref="auc:Source"/>
+                                    </xs:extension>
+                                  </xs:simpleContent>
+                                </xs:complexType>
+                              </xs:element>
+                            </xs:sequence>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
                     </xs:complexType>
                   </xs:element>
                 </xs:sequence>
@@ -12861,6 +13085,26 @@
           <xs:attribute ref="auc:Source"/>
         </xs:extension>
       </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="RefrigerationLoad">
+    <xs:annotation>
+      <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (MMBtu/hr)</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:simpleContent>
+        <xs:extension base="xs:decimal">
+          <xs:attribute ref="auc:Source"/>
+        </xs:extension>
+      </xs:simpleContent>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SuctionGroupID">
+    <xs:annotation>
+      <xs:documentation>ID number of the suction group that serves the case, walk-in or compressor.</xs:documentation>
+    </xs:annotation>
+    <xs:complexType>
+      <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
     </xs:complexType>
   </xs:element>
   <xs:element name="PremisesName" type="xs:string">
