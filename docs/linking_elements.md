@@ -33,6 +33,7 @@ The following table lists all elements that require an `IDREF` attribute, and an
 | CoolingDeliveryID | Delivery | BuildingSync/Facilities/Facility/Systems/HVACSystems/HVACSystem/HeatingAndCoolingSystems/Deliveries/Delivery |
 | LinkedDeliveryID | Delivery | BuildingSync/Facilities/Facility/Systems/HVACSystems/HVACSystem/HeatingAndCoolingSystems/Deliveries/Delivery |
 | DoorID | Door | BuildingSync/Facilities/Facility/Systems/FenestrationSystems/FenestrationSystem/FenestrationType/Door |
+| ElectricalDistributionSystemID | ElectricalDistributionSystem | BuildingSync/Facilities/Facility/Systems/ElectricalDistributionSystems/ElectricalDistributionSystem |
 | ExteriorFloorID | ExteriorFloorSystem | BuildingSync/Facilities/Facility/Systems/ExteriorFloorSystems/ExteriorFloorSystem |
 | LinkedFacilityID | Facility | BuildingSync/Facilities/Facility |
 | DocumentReference | File | BuildingSync/Facilities/Facility/Files/File |
