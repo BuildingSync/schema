@@ -31,7 +31,7 @@ jobs:
       - name: Build Changelog
         run: |
           # grab the most recent version section from the changelog
-          python -c 'print(open("CHANGELOG.md").read().split("## ")[1])' > ${{ github.workflow }}-CHANGELOG.md
+          python -c 'print(open("CHANGELOG.md").read().split("\n## ")[1])' > ${{ github.workflow }}-CHANGELOG.md
           cat ${{ github.workflow }}-CHANGELOG.md
       - name: Release with Artifacts
         uses: softprops/action-gh-release@v3
