@@ -45,7 +45,7 @@ Add the following global elements after `auc:ReceiverCapacity`. The numeric elem
 ```xml
 <xs:element name="RefrigerationLoad">
   <xs:annotation>
-    <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (Btu/hr)</xs:documentation>
+    <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (MMBtu/hr)</xs:documentation>
   </xs:annotation>
   <xs:complexType>
     <xs:simpleContent>
@@ -107,12 +107,12 @@ Add these elements at the end of `auc:CentralRefrigerationSystem`, after `auc:Co
           <xs:sequence>
             <xs:element name="SuctionGroupName" type="xs:string" minOccurs="0">
               <xs:annotation>
-                <xs:documentation>Name or tag of the suction group as written on the drawings, for example "A" or "Low temperature".</xs:documentation>
+                <xs:documentation>Name or tag of the suction group, as written on the drawings.</xs:documentation>
               </xs:annotation>
             </xs:element>
             <xs:element name="SaturatedSuctionTemperature" minOccurs="0">
               <xs:annotation>
-                <xs:documentation>Design saturated suction temperature of the suction group. (°F)</xs:documentation>
+                <xs:documentation>Design saturated suction temperature of the suction group: the saturation temperature of the refrigerant at the suction pressure. Suction Vapor Temperature, on the system, is the temperature of the vapor returning to the compressors. (°F)</xs:documentation>
               </xs:annotation>
               <xs:complexType>
                 <xs:simpleContent>
@@ -146,12 +146,12 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
 <xs:element ref="auc:SuctionGroupID" minOccurs="0"/>
 <xs:element name="RefrigerationCircuit" type="xs:string" minOccurs="0">
   <xs:annotation>
-    <xs:documentation>Circuit of the refrigeration system that serves the case or walk-in, as written on the drawings, for example "A-3".</xs:documentation>
+    <xs:documentation>Circuit of the refrigeration system that serves the case or walk-in, as written on the drawings.</xs:documentation>
   </xs:annotation>
 </xs:element>
 <xs:element name="RefrigeratedCaseFamily" minOccurs="0">
   <xs:annotation>
-    <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used in its equipment classes, for example VOP for vertical open. Walk-ins are described by Door Configuration instead.</xs:documentation>
+    <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used to name its equipment classes in 10 CFR 431.66. The family includes whether the case has doors and how it is oriented, so Refrigerated Case Doors and Case Door Orientation, when given, should agree with it. Walk-ins are described by Door Configuration instead.</xs:documentation>
   </xs:annotation>
   <xs:simpleType>
     <xs:restriction base="xs:string">
@@ -169,7 +169,7 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
     </xs:restriction>
   </xs:simpleType>
 </xs:element>
-<xs:element name="RefrigeratedCaseDoorCount" minOccurs="0">
+<xs:element name="NumberOfCaseDoors" minOccurs="0">
   <xs:annotation>
     <xs:documentation>Number of doors on the case or walk-in, such as glass reach-in doors.</xs:documentation>
   </xs:annotation>
@@ -221,7 +221,7 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
     </xs:restriction>
   </xs:simpleType>
 </xs:element>
-<xs:element name="DefrostsPerDay" minOccurs="0">
+<xs:element name="DefrostingCyclesPerDay" minOccurs="0">
   <xs:annotation>
     <xs:documentation>Number of scheduled defrost cycles per day.</xs:documentation>
   </xs:annotation>
@@ -233,7 +233,7 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
     </xs:simpleContent>
   </xs:complexType>
 </xs:element>
-<xs:element name="DefrostDuration" minOccurs="0">
+<xs:element name="DefrostingDuration" minOccurs="0">
   <xs:annotation>
     <xs:documentation>Duration of each scheduled defrost cycle, or its fail-safe time if only that is given. (min)</xs:documentation>
   </xs:annotation>
@@ -245,9 +245,9 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
     </xs:simpleContent>
   </xs:complexType>
 </xs:element>
-<xs:element name="DefrostHeaterPower" minOccurs="0">
+<xs:element name="DefrostingHeaterPower" minOccurs="0">
   <xs:annotation>
-    <xs:documentation>Total power of the electric defrost heaters of the case or walk-in. (W)</xs:documentation>
+    <xs:documentation>Total real power of the electric defrost heaters of the case or walk-in. (W)</xs:documentation>
   </xs:annotation>
   <xs:complexType>
     <xs:simpleContent>
@@ -259,7 +259,7 @@ Add these elements at the end of `auc:RefrigerationUnit`, after `RefrigerationEn
 </xs:element>
 <xs:element name="EvaporatorFanPower" minOccurs="0">
   <xs:annotation>
-    <xs:documentation>Total power of the evaporator fans of the case or walk-in. (W)</xs:documentation>
+    <xs:documentation>Total real power of the evaporator fans of the case or walk-in. (W)</xs:documentation>
   </xs:annotation>
   <xs:complexType>
     <xs:simpleContent>
@@ -317,7 +317,13 @@ Add two rows to `docs/linking_elements.md`:
 | CentralRefrigerationSystemID | RefrigerationSystem | BuildingSync/Facilities/Facility/Systems/RefrigerationSystems/RefrigerationSystem                                                                                   |
 | SuctionGroupID               | SuctionGroup        | BuildingSync/Facilities/Facility/Systems/RefrigerationSystems/RefrigerationSystem/RefrigerationSystemCategory/CentralRefrigerationSystem/SuctionGroups/SuctionGroup |
 
-Unchanged: `auc:SuctionVaporTemperature`, which a system with one suction group can keep using, `auc:NetRefrigerationCapacity`, `auc:RefrigeratedCaseDoors`, `auc:DefrostingType`, `auc:LampPower` and `auc:AntiSweatHeaters`. A remote condenser stays an `auc:CondenserPlant` linked through `auc:CondenserPlantIDs`, with its condensing temperature, design ambient temperature and temperature difference. Not included: refrigeration controllers, which a controls proposal could cover, capacity safety factors and compressor rating bases, and transcritical CO2 gas cooler design.
+Unchanged: `auc:NetRefrigerationCapacity`, `auc:RefrigeratedCaseDoors`, `auc:DefrostingType`, `auc:LampPower` and `auc:AntiSweatHeaters`. A remote condenser stays an `auc:CondenserPlant` linked through `auc:CondenserPlantIDs`, with its condensing temperature, design ambient temperature and temperature difference. Not included: refrigeration controllers, which a controls proposal could cover, capacity safety factors and compressor rating bases, and transcritical CO2 gas cooler design.
+
+The description of the existing `auc:SuctionVaporTemperature` gains a sentence that points to the new element, because the two are different quantities:
+
+```xml
+<xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. The design saturated suction temperature of each suction group is in Saturated Suction Temperature. (°F)</xs:documentation>
+```
 
 The pull request adds an example file with the new elements, including the fragments below (synthetic values): a rack with two suction groups, and a low-temperature case that it serves.
 
@@ -347,17 +353,17 @@ The pull request adds an example file with the new elements, including the fragm
         <auc:CapacityUnits>Btu/hr</auc:CapacityUnits>
         <auc:SuctionGroupID IDref="SuctionGroup-A-MT"/>
       </auc:RefrigerationCompressor>
-      <auc:RefrigerationLoad auc:Source="Drawings">230000</auc:RefrigerationLoad>
+      <auc:RefrigerationLoad auc:Source="Drawings">0.23</auc:RefrigerationLoad>
       <auc:SuctionGroups>
         <auc:SuctionGroup ID="SuctionGroup-A-LT">
           <auc:SuctionGroupName>A-LT</auc:SuctionGroupName>
           <auc:SaturatedSuctionTemperature auc:Source="Drawings">-25</auc:SaturatedSuctionTemperature>
-          <auc:RefrigerationLoad auc:Source="Drawings">68000</auc:RefrigerationLoad>
+          <auc:RefrigerationLoad auc:Source="Drawings">0.068</auc:RefrigerationLoad>
         </auc:SuctionGroup>
         <auc:SuctionGroup ID="SuctionGroup-A-MT">
           <auc:SuctionGroupName>A-MT</auc:SuctionGroupName>
           <auc:SaturatedSuctionTemperature auc:Source="Drawings">18</auc:SaturatedSuctionTemperature>
-          <auc:RefrigerationLoad auc:Source="Drawings">162000</auc:RefrigerationLoad>
+          <auc:RefrigerationLoad auc:Source="Drawings">0.162</auc:RefrigerationLoad>
         </auc:SuctionGroup>
       </auc:SuctionGroups>
     </auc:CentralRefrigerationSystem>
@@ -376,14 +382,14 @@ The pull request adds an example file with the new elements, including the fragm
       <auc:SuctionGroupID IDref="SuctionGroup-A-LT"/>
       <auc:RefrigerationCircuit>A-1</auc:RefrigerationCircuit>
       <auc:RefrigeratedCaseFamily>Vertical closed transparent</auc:RefrigeratedCaseFamily>
-      <auc:RefrigeratedCaseDoorCount auc:Source="Drawings">5</auc:RefrigeratedCaseDoorCount>
+      <auc:NumberOfCaseDoors auc:Source="Drawings">5</auc:NumberOfCaseDoors>
       <auc:CaseTemperature auc:Source="Drawings">-10</auc:CaseTemperature>
       <auc:EvaporatorTemperature auc:Source="Drawings">-20</auc:EvaporatorTemperature>
-      <auc:RefrigerationLoad auc:Source="Drawings">4200</auc:RefrigerationLoad>
+      <auc:RefrigerationLoad auc:Source="Drawings">0.0042</auc:RefrigerationLoad>
       <auc:ExpansionValveType>Electronic</auc:ExpansionValveType>
-      <auc:DefrostsPerDay auc:Source="Drawings">1</auc:DefrostsPerDay>
-      <auc:DefrostDuration auc:Source="Drawings">40</auc:DefrostDuration>
-      <auc:DefrostHeaterPower auc:Source="Drawings">2600</auc:DefrostHeaterPower>
+      <auc:DefrostingCyclesPerDay auc:Source="Drawings">1</auc:DefrostingCyclesPerDay>
+      <auc:DefrostingDuration auc:Source="Drawings">40</auc:DefrostingDuration>
+      <auc:DefrostingHeaterPower auc:Source="Drawings">2600</auc:DefrostingHeaterPower>
       <auc:EvaporatorFanPower auc:Source="Drawings">230</auc:EvaporatorFanPower>
     </auc:RefrigerationUnit>
   </auc:RefrigerationSystemCategory>

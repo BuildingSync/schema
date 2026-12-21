@@ -8603,7 +8603,7 @@
                   <xs:element ref="auc:ReceiverCapacity" minOccurs="0"/>
                   <xs:element name="SuctionVaporTemperature" minOccurs="0">
                     <xs:annotation>
-                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. (°F)</xs:documentation>
+                      <xs:documentation>The temperature of the refrigerant vapor returning to the compressor or condensing unit. The design saturated suction temperature of each suction group is in Saturated Suction Temperature. (°F)</xs:documentation>
                     </xs:annotation>
                     <xs:complexType>
                       <xs:simpleContent>
@@ -8729,12 +8729,12 @@
                             <xs:sequence>
                               <xs:element name="SuctionGroupName" type="xs:string" minOccurs="0">
                                 <xs:annotation>
-                                  <xs:documentation>Name or tag of the suction group as written on the drawings, for example "A" or "Low temperature".</xs:documentation>
+                                  <xs:documentation>Name or tag of the suction group, as written on the drawings.</xs:documentation>
                                 </xs:annotation>
                               </xs:element>
                               <xs:element name="SaturatedSuctionTemperature" minOccurs="0">
                                 <xs:annotation>
-                                  <xs:documentation>Design saturated suction temperature of the suction group. (°F)</xs:documentation>
+                                  <xs:documentation>Design saturated suction temperature of the suction group: the saturation temperature of the refrigerant at the suction pressure. Suction Vapor Temperature, on the system, is the temperature of the vapor returning to the compressors. (°F)</xs:documentation>
                                 </xs:annotation>
                                 <xs:complexType>
                                   <xs:simpleContent>
@@ -8914,7 +8914,7 @@
                   </xs:element>
                   <xs:element name="RefrigeratedCaseFamily" minOccurs="0">
                     <xs:annotation>
-                      <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used in its equipment classes, for example VOP for vertical open. Walk-ins are described by Door Configuration instead.</xs:documentation>
+                      <xs:documentation>Equipment family of a refrigerated display case, as defined for commercial refrigeration equipment in 10 CFR 431.62 and used to name its equipment classes in 10 CFR 431.66. The family includes whether the case has doors and how it is oriented, so Refrigerated Case Doors and Case Door Orientation, when given, should agree with it. Walk-ins are described by Door Configuration instead.</xs:documentation>
                     </xs:annotation>
                     <xs:simpleType>
                       <xs:restriction base="xs:string">
@@ -8932,7 +8932,7 @@
                       </xs:restriction>
                     </xs:simpleType>
                   </xs:element>
-                  <xs:element name="RefrigeratedCaseDoorCount" minOccurs="0">
+                  <xs:element name="NumberOfCaseDoors" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>Number of doors on the case or walk-in, such as glass reach-in doors.</xs:documentation>
                     </xs:annotation>
@@ -8984,7 +8984,7 @@
                       </xs:restriction>
                     </xs:simpleType>
                   </xs:element>
-                  <xs:element name="DefrostsPerDay" minOccurs="0">
+                  <xs:element name="DefrostingCyclesPerDay" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>Number of scheduled defrost cycles per day.</xs:documentation>
                     </xs:annotation>
@@ -8996,7 +8996,7 @@
                       </xs:simpleContent>
                     </xs:complexType>
                   </xs:element>
-                  <xs:element name="DefrostDuration" minOccurs="0">
+                  <xs:element name="DefrostingDuration" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>Duration of each scheduled defrost cycle, or its fail-safe time if only that is given. (min)</xs:documentation>
                     </xs:annotation>
@@ -9008,7 +9008,7 @@
                       </xs:simpleContent>
                     </xs:complexType>
                   </xs:element>
-                  <xs:element name="DefrostHeaterPower" minOccurs="0">
+                  <xs:element name="DefrostingHeaterPower" minOccurs="0">
                     <xs:annotation>
                       <xs:documentation>Total real power of the electric defrost heaters of the case or walk-in. (W)</xs:documentation>
                     </xs:annotation>
@@ -12869,7 +12869,7 @@
   </xs:element>
   <xs:element name="RefrigerationLoad">
     <xs:annotation>
-      <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (Btu/hr)</xs:documentation>
+      <xs:documentation>Design refrigeration load: the heat that the refrigeration system must remove from the case, walk-in, suction group or system at design conditions, as listed on refrigeration schedules. (MMBtu/hr)</xs:documentation>
     </xs:annotation>
     <xs:complexType>
       <xs:simpleContent>
