@@ -12045,7 +12045,7 @@
       </xs:element>
       <xs:element name="DistributionVoltage" minOccurs="0">
         <xs:annotation>
-          <xs:documentation>Nominal line-to-line voltage of the circuits that the equipment distributes, for example 208 for a 208Y/120 V panelboard. For a transformer, the secondary voltage. The voltage that supplies the equipment, such as the primary voltage of a transformer, is given in Electrical Characteristics. (V)</xs:documentation>
+          <xs:documentation>Nominal line-to-line voltage of the circuits that the equipment distributes. For a transformer, the secondary voltage. The voltage that supplies the equipment, such as the primary voltage of a transformer, is given in Electrical Characteristics. (V)</xs:documentation>
         </xs:annotation>
         <xs:complexType>
           <xs:simpleContent>
@@ -12112,7 +12112,7 @@
       </xs:element>
       <xs:element name="ShortCircuitCurrentRating" minOccurs="0">
         <xs:annotation>
-          <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings</xs:documentation>
+          <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings. (kA)</xs:documentation>
         </xs:annotation>
         <xs:complexType>
           <xs:simpleContent>
@@ -12148,7 +12148,7 @@
       </xs:element>
       <xs:element name="DemandLoad" minOccurs="0">
         <xs:annotation>
-          <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule</xs:documentation>
+          <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule. (kVA)</xs:documentation>
         </xs:annotation>
         <xs:complexType>
           <xs:simpleContent>

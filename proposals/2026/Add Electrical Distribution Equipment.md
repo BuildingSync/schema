@@ -141,7 +141,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="ShortCircuitCurrentRating" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings</xs:documentation>
+        <xs:documentation>Short-circuit current rating of the equipment, or the interrupting rating of its devices, as listed on the drawings. (kA)</xs:documentation>
       </xs:annotation>
       <xs:complexType>
         <xs:simpleContent>
@@ -177,7 +177,7 @@ Add the following `xs:complexType` after `auc:OnsiteStorageTransmissionGeneratio
     </xs:element>
     <xs:element name="DemandLoad" minOccurs="0">
       <xs:annotation>
-        <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule.</xs:documentation>
+        <xs:documentation>Estimated demand load of the circuits that the equipment serves, as calculated on its schedule. (kVA)</xs:documentation>
       </xs:annotation>
       <xs:complexType>
         <xs:simpleContent>
@@ -239,7 +239,7 @@ Add this global element, and insert a reference to it in `auc:ElectricalCharacte
 ```xml
 <xs:element name="ElectricalDistributionSystemID">
   <xs:annotation>
-    <xs:documentation>ID number of the electrical distribution equipment, such as a panelboard or switchboard, that supplies the asset. For distribution equipment, the equipment that feeds it. Use one element for each source</xs:documentation>
+    <xs:documentation>ID number of the electrical distribution equipment, such as a panelboard or switchboard, that supplies the asset. For distribution equipment, the equipment that feeds it. Use one element for each source.</xs:documentation>
   </xs:annotation>
   <xs:complexType>
     <xs:attribute name="IDref" type="xs:IDREF" use="required"/>
