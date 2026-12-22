@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<auc:BuildingSync xmlns:auc="http://buildingsync.net/schemas/bedes-auc/2019" version="2.8.0">
+  <auc:Facilities>
+    <auc:Facility ID="Facility-1">
+      <auc:Sites>
+        <auc:Site ID="Site-1">
+          <auc:Buildings>
+            <auc:Building ID="Building-1">
+              <auc:PremisesName>Example store, classification codes</auc:PremisesName>
+            </auc:Building>
+          </auc:Buildings>
+        </auc:Site>
+      </auc:Sites>
+      <auc:Systems>
+        <auc:HVACSystems>
+          <auc:HVACSystem ID="HVACSystem-RTU-1">
+            <auc:EquipmentID>RTU-1</auc:EquipmentID>
+            <auc:ClassificationCodes>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>ASTM E1557-09 UNIFORMAT II</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>D3050</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Terminal and Package Units</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>NAVFAC Design-Build RFP Uniformat Structure, level 4</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>D305006</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Package Units</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>Custom</auc:ClassificationSystem>
+                <auc:ClassificationSystemCustomName>Owner equipment class</auc:ClassificationSystemCustomName>
+                <auc:ClassificationCodeValue>HVAC-RTU</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Packaged rooftop unit</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+            </auc:ClassificationCodes>
+          </auc:HVACSystem>
+        </auc:HVACSystems>
+        <auc:LightingSystems>
+          <auc:LightingSystem ID="LightingSystem-A">
+            <auc:EquipmentID>A</auc:EquipmentID>
+            <auc:ClassificationCodes>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>ASTM E1557-09 UNIFORMAT II</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>D5020</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Lighting and Branch Wiring</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>MasterFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>MasterFormat 2018</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>26 51 00</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Interior Lighting</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+            </auc:ClassificationCodes>
+          </auc:LightingSystem>
+        </auc:LightingSystems>
+        <auc:FanSystems>
+          <auc:FanSystem ID="FanSystem-EF-1">
+            <auc:EquipmentID>EF-1</auc:EquipmentID>
+            <auc:ClassificationCodes>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>ASTM E1557-09 UNIFORMAT II</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>D3040</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Distribution Systems</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>UniFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>NAVFAC Design-Build RFP Uniformat Structure, level 4</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>D304007</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>Exhaust Systems</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+              <auc:ClassificationCode>
+                <auc:ClassificationSystem>MasterFormat</auc:ClassificationSystem>
+                <auc:ClassificationSystemVersion>MasterFormat 2018</auc:ClassificationSystemVersion>
+                <auc:ClassificationCodeValue>23 34 00</auc:ClassificationCodeValue>
+                <auc:ClassificationCodeName>HVAC Fans</auc:ClassificationCodeName>
+              </auc:ClassificationCode>
+            </auc:ClassificationCodes>
+          </auc:FanSystem>
+        </auc:FanSystems>
+      </auc:Systems>
+    </auc:Facility>
+  </auc:Facilities>
+</auc:BuildingSync>
