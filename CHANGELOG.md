@@ -1,5 +1,83 @@
 # BuildingSync
 
+## Version 2.8.0
+
+BuildingSync Version 2.8.0 adds optional elements for recording equipment details found in construction drawings (e.g. electrical characteristics, design conditions, classification codes, and refrigerant data), introduces electrical distribution systems, and expands equipment type and measure options.
+
+Date Range: 09/20/25 - 12/22/26
+
+| Category              | Count |
+| --------------------- | ----- |
+| Schema: Controls      | 0     |
+| Schema: Documentation | 1     |
+| Schema: General       | 7     |
+| Schema: Measures      | 1     |
+| Schema: Reports       | 1     |
+| Schema: Systems       | 7     |
+| Schema: Validation    | 0     |
+| Other                 | 5     |
+| **Total**             | 21    |
+
+### Breaking Changes
+
+_No breaking changes_
+
+### Non-breaking Changes
+
+- [#592](https://github.com/BuildingSync/schema/pull/592), Add Design Operating Conditions to Equipment (`Systems`)
+- [#591](https://github.com/BuildingSync/schema/pull/591), Add Refrigeration Suction Groups and Case Detail (`Systems`)
+- [#590](https://github.com/BuildingSync/schema/pull/590), Add Electrical Distribution Equipment (`Systems`)
+- [#589](https://github.com/BuildingSync/schema/pull/589), Add Classification Codes to All Assets (`General`)
+- [#588](https://github.com/BuildingSync/schema/pull/588), Add new measures to support BETTER (`Measures`)
+- [#587](https://github.com/BuildingSync/schema/pull/587), Add Identifiers, Drawing References and Notes to All Assets (`General`)
+- [#586](https://github.com/BuildingSync/schema/pull/586), Add Equipment Type Enumerations and PumpType (`Systems`)
+- [#585](https://github.com/BuildingSync/schema/pull/585), Add Refrigerants, RefrigerantCharge and ReceiverCapacity (`Systems`)
+- [#584](https://github.com/BuildingSync/schema/pull/584), Add Current Cooling and Heating Efficiency Ratings (`Systems`)
+- [#583](https://github.com/BuildingSync/schema/pull/583), Add ElectricalCharacteristics to All Assets (`General`)
+- [#580](https://github.com/BuildingSync/schema/pull/580), Remove deprecated elements from examples (`No Changes`)
+- [#573](https://github.com/BuildingSync/schema/pull/573), Add Condition elements to Envelope Systems and Section links (`General`)
+- [#570](https://github.com/BuildingSync/schema/pull/570), Add `LinkedPremises` linking guidance to docs (`No Changes`)
+- [#569](https://github.com/BuildingSync/schema/pull/569), Refactor/consolidate remaining identical duplicates (`General`)
+- [#568](https://github.com/BuildingSync/schema/pull/568), Add CI check for examples using deprecated elements (`No Changes`)
+- [#567](https://github.com/BuildingSync/schema/pull/567), Add PercentType and Allow Negative Bias Errors (`General`)
+- [#566](https://github.com/BuildingSync/schema/pull/566), Add RECS to BenchmarkType (`Reports`)
+- [#565](https://github.com/BuildingSync/schema/pull/565), Fix notebook smalloffice L100 example (`No Changes`)
+- [#564](https://github.com/BuildingSync/schema/pull/564), Deduplicate use of Tightness as both an element and a simple type (`General`)
+- [#561](https://github.com/BuildingSync/schema/pull/561), Add `Field-assembled DX system` to `DXSystemType` (`Systems`, `Documentation`)
+- [#531](https://github.com/BuildingSync/schema/pull/531), Update notebook examples (`No Changes`)
+
+### Non-schema Changes
+
+_No non-schema changes_
+
+### Issues
+
+New Issues: 5 (#535, #541, #559, #560, #562)
+
+Closed Issues: 21
+
+- [#151](https://github.com/BuildingSync/schema/issues/151), Break up schema into multiple files
+- [#154](https://github.com/BuildingSync/schema/issues/154), Need 'uber building' that expresses one of everything in audit template (`enhancement`)
+- [#167](https://github.com/BuildingSync/schema/issues/167), DXSystemType
+- [#170](https://github.com/BuildingSync/schema/issues/170), Add Support for Multiple PrimaryHVACSystemType
+- [#183](https://github.com/BuildingSync/schema/issues/183), MeteringConfiguration
+- [#195](https://github.com/BuildingSync/schema/issues/195), Add HeatingAndCoolingSystem (singular) as child of HeatingAndCoolingSystems
+- [#198](https://github.com/BuildingSync/schema/issues/198), auc:Benchmark/auc:BenchmarkType Align Options to Standard 211 6.1.3
+- [#218](https://github.com/BuildingSync/schema/issues/218), Linked Premises - how specific to be when linking?
+- [#285](https://github.com/BuildingSync/schema/issues/285), Implement TimeOfWeekTemperatureModel as part of DerivedModel (`enhancement`)
+- [#297](https://github.com/BuildingSync/schema/issues/297), Add PercentType or Equivalent (`enhancement`)
+- [#370](https://github.com/BuildingSync/schema/issues/370), Feature request: add asset condition
+- [#391](https://github.com/BuildingSync/schema/issues/391), Feature request: File attachments (`enhancement`, `workaround`, `feature`)
+- [#428](https://github.com/BuildingSync/schema/issues/428), Element and simpletype have same name
+- [#450](https://github.com/BuildingSync/schema/issues/450), GPC20 (ASHRAE) - Use Cases for Data Exchange in the Built Env.
+- [#474](https://github.com/BuildingSync/schema/issues/474), FanBased child elements omitted (`bug`, `Systems`)
+- [#517](https://github.com/BuildingSync/schema/issues/517), Notebook example SmallOffice not passing use case validation
+- [#535](https://github.com/BuildingSync/schema/issues/535), Update BenchmarkType per STD.211 6.1.3
+- [#541](https://github.com/BuildingSync/schema/issues/541), Web Site linkes to schema's are broken.
+- [#559](https://github.com/BuildingSync/schema/issues/559), Schema viewer omits children of globally declared elements that use a named complexType (extends #474)
+- [#560](https://github.com/BuildingSync/schema/issues/560), Add CI check that example files don't use deprecated elements
+- [#562](https://github.com/BuildingSync/schema/issues/562), Add AI assistant rules (Copilot / agent instructions) for the schema repo
+
 ## Version 2.7.0
 
 BuildingSync Version 2.7.0 adds new elements for file attachment feature and `FederalBuilding`, and generalizes usage of Optional Elements (e.g. `EquipmentCondition`, `EquipmentID`) to all assets/systems.
@@ -721,6 +799,7 @@ Version 0.2 changes are listed below. The big change for 0.2 was the resetting o
 9/14/2015 - Hendron
 
 - BEDES 1.1 related updates
+
   - Enumeration for OccupancyClassification was updated
   - Custom was added to the IdentifierLabel enumeration.
   - For detailed address types, the StreetNumber element was split into Prefix, Numeric, and Suffix.
